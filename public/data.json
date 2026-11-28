@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:10:49.893034+00:00",
+  "updated_at": "2026-11-28T20:24:27.713963+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-11-28 08:10",
+      "detected_at": "2026-11-28 20:24",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "‘젠슨황 불륜 상대’ 연계 중국 시설서 엔비디아 최첨단 칩 발견 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzZGxJMXowcXhCa0hIMXlRVTJEeEVYTFBHb1RTcW90OFY4YXYzQUsxR3ZWQW95aEczLWVENzBIUnFpY2QwM2FjVl94Z25kTW5GaEVycQ?oc=5",
-          "published_at": "2026-11-27 22:45"
+          "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은? - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9od2JLZGdLMElaLTFvR3l3VjJwX0xNMW1jMURqNjhDaTY2WHNUcFZCMFZfSGxXSW1kRk85UUs5a3g2SC1ldm1nTW1TZXl1enotaU5Dcnp0bnNoakFzSmh5Y0FhYUJ2dw?oc=5",
+          "published_at": "2026-11-28 12:05"
         },
         {
-          "title": "[뉴욕증시] AI株 '블랙 프라이데이 쇼핑'…필리 반도체 지수 4.7%↑ - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00R0hnczVjS3UtTjdQdTF1RHVBdkNIc3NFeEp3aFFpRVJzMWNsXzAzbUpjQURuczNlN2tjckhvRW1hYmxJUnl0azBLRXZUWlkzMGJqM1ctLUdObEFYU2lsOFpMa3QyQktTZXdxRnRxeDc?oc=5",
-          "published_at": "2026-11-27 18:23"
+          "title": "한성숙 총리, 삼전·하이닉스에 \"신입 많이 채용해 달라\" - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGxtNDU1T3owalJPRUdpLXN2QWpaWHg3dWR3cDJIQ1JWbk9MU0Q4UVd6UTZ6dzNHQVAtMFZNcmJCOEVHOU5kT0RyNXNCSFZ4NlhocXJ4UWJiSlRaM2toeHNqM3BXQnlISDAyMkZ1a3RzYW5LRU11SHRYSXNqOFNaaFcwVkROLTQ?oc=5",
+          "published_at": "2026-11-28 09:12"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-11-28 08:10",
+      "detected_at": "2026-11-28 20:24",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "“한은 금리 인상, 이제 시작일 뿐?”…다시 빨라진 글로벌 ‘긴축 시계’ - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIOWdNcGJZSU5leU5Qd2k5QkR2ZTg2TW9QNU4yUVJaWnExV3Z1SkJnWGlDeGI4cF9Vd21PdFpSQ3JpLTJzM0RUNFhfM0RPUE81Vmc?oc=5",
-          "published_at": "2026-11-27 22:52"
+          "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+          "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+          "published_at": "2026-11-24 13:33"
         },
         {
-          "title": "[인도 특징주] 아다니 그룹, 3000억원 규모 채권 발행 나선다 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVdjRTLTdhOTlFS3dLRDRZbkVNc0w2Y0xJeUxWcURUTzZ1cXhqcDRYZk5WME5XVmhvV1BiNU5uWHBqQnNqNm5aeVM3dmFMNlp1VW1zcUxuaDhzd0NJ?oc=5",
-          "published_at": "2026-11-27 08:22"
+          "title": "Warsh wants Fed officials to talk less. Instead, they’re talking more",
+          "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
+          "published_at": "2026-11-20 21:10"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-11-28 08:10",
+      "detected_at": "2026-11-28 20:24",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -683,7 +683,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-11-28 08:10",
+      "detected_at": "2026-11-28 20:24",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -723,7 +723,7 @@
         {
           "title": "Global power grid supercycle drives electrification giants to record backlogs",
           "url": "https://www.bloomberg.com",
-          "published_at": "2026-11-28 08:10"
+          "published_at": "2026-11-28 20:24"
         }
       ]
     }
