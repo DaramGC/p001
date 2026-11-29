@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:45:30.276967+00:00",
+  "updated_at": "2026-11-29T20:44:34.519847+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -32,8 +32,8 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,333.90",
-      "change": "-0.74%",
+      "price": "1,332.98",
+      "change": "-0.81%",
       "is_up": false
     },
     {
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-11-29 07:45",
+      "detected_at": "2026-11-29 20:44",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "트럼프가 구한 젠슨 황, 미 의회 시험대에···반도체 우회 공급부터 정경유착까지 - 경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VTnBicV92NnV2QldVQkluNG91cmNXY0VBVGZnbWRTaDdkN1BrLV9DeDhnbnE2WU5NRXVPVEhqbWRGZ2JNX2tIX0Z4UzFxV0dfVXFXeDBwY2U5QQ?oc=5",
-          "published_at": "2026-11-29 03:14"
+          "title": "미국의 광주 반도체 팹 ‘구조적 과잉생산’ 지적에... 李 “예민하게 반응할 필요 있나” - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1hfd2taeTZJZUQ5dEs4bTV6VFk3VTROYTBEZmQ0Uk91UV92LUM0ZUN6dmFYZTU5aG1qSnlyVkNKTzc3a3c0NVJwSkR5d2pRMWlwMms2d0pMY1BQNTQ3ZC1sajFfOHczU2M2MlpiSTBKUUhyMS10bUdDMWh4eDdUeHh5T1VpNGVLYlZMZHVhWG9nWTl2bXFOc2ZR0gGuAUFVX3lxTE5lYzFwZ1NKVi1GTWlZUlc0ZVZuT0NlXzYzaEJTVko2QnpYQTVEaG95QmZfVlRuWVFNRmxyMjlxNmRPYTBmNmtVU2xrS0tBQnRLRVlUcUVNR0JPR1dGS0V2VUp6T0tEcTJqRFlhSWRZRmZwSTZraW0tZFR4OHBGSEtpRW9NS1Z0aEhpWnJTeVl0WkJTcHVpNDFkTkxTQWhPZ3d4anJ3bHUxSFR0OVB0dw?oc=5",
+          "published_at": "2026-11-29 10:45"
         },
         {
-          "title": "한국은행 이슈노트 \"반도체 호황 시차 두고 내수 뒷받침할 것\" - MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxNGc1NzVVamJZOXNub3pqX1FZUFhJQ0I1U0NhalE2UTE1Q3NiU2NTUzl6dEx3LWlEVlRrM1lNMFU0dUtiWFBfcHZQVjc0LU5VcURSTnJIX3RZVkdhT0kyMTR3c0d6VkJZWHpDbGN0bHlXT0xJ0gF0QVVfeXFMTjZDT3AzSmJBWlE3dnIyTlhOVl9Id3Z4TE9lM0VQVTktOWRfMmtDbzRFbzRPWWJ1VThmT0g2Z2lDc0QzMUpxTmpzTk5kTV9JaGJJcFJ4N3d3VVVGTXdmUmd0eDZUZXlIUllnSFdveUl5aDBpUS0?oc=5",
-          "published_at": "2026-11-29 03:01"
+          "title": "한성숙 총리, 삼전·하이닉스에 \"신입 많이 채용해 달라\" - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGxtNDU1T3owalJPRUdpLXN2QWpaWHg3dWR3cDJIQ1JWbk9MU0Q4UVd6UTZ6dzNHQVAtMFZNcmJCOEVHOU5kT0RyNXNCSFZ4NlhocXJ4UWJiSlRaM2toeHNqM3BXQnlISDAyMkZ1a3RzYW5LRU11SHRYSXNqOFNaaFcwVkROLTQ?oc=5",
+          "published_at": "2026-11-28 09:12"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-11-29 07:45",
+      "detected_at": "2026-11-29 20:44",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,9 +623,9 @@
       ],
       "sources": [
         {
-          "title": "고물가에도 미국 블랙프라이데이 소비 호조...온라인 쇼핑 역대 최대 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rc2JOeV90dVV6cXRrcjFNR1pCa0hiQkY5VU1KbnkyNHhJOTFTX0VpTEhOckFOUHFvdjlnRFg5R0RxSDBTOVVRUWN6THlpRU1oUlc3U01YSW9kSlhfbGc?oc=5",
-          "published_at": "2026-11-28 21:55"
+          "title": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\" - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
+          "published_at": "2026-11-29 18:50"
         },
         {
           "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-11-29 07:45",
+      "detected_at": "2026-11-29 20:44",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,14 +671,14 @@
       ],
       "sources": [
         {
-          "title": "증안펀드 20조원까지 커지나…5대 금융 최대 2조씩 검토 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZTVVNck9jalZIVUFrd1BtZWpFRDNkZExlRjdKeXN2aDBNYnhrcFJJaUQ4VHZKdThYWUcwbTFXVFdWTGJ6Q25FZlNTQTJCaGZJX0Zjc2RDbXdYMUXSAWBBVV95cUxOMnZ1QXhvV0tPaC1yWFNzbktlVU0za3Q4UjZmSGxDbXZnSmd5SlBQM25NcWtvdkVjMjM3Y1NnODN0X0dUZXpoQzZSeGQ0QmdIYlFlUnZNY0YzM2tBbGhHSXQ?oc=5",
-          "published_at": "2026-11-28 20:35"
+          "title": "금융권, 10조 원대 증안펀드 자금 납입하기로 - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnNmk3dU5rZE9oVG5RTEZQc05wY24xNTJENTQyV2pGWTljellwRlpKRmMyN190eGFaWElNbXctQU5vSl9zTGRzdGs0c3k0U21Jc3BuajZZZGhlX2c?oc=5",
+          "published_at": "2026-11-29 11:34"
         },
         {
-          "title": "수은, 두산에너빌리티 'SMR 공장' 신설에 7000억원 금융 지원 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOMjZiekxiUlJmWm0xQThnMmxkbTc5N2ZETDN1QjZ5WWViMnczcElmUTBLU0xTSlM4Qk5JcXQzYmZPVXNwSUJtd1pSS3MtNmVQYlk4Y0JFQ1NzdEZT?oc=5",
-          "published_at": "2026-11-29 00:25"
+          "title": "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0xxcUlvOHhqak40VGtDT2RJOVBwa2JTdEx5Qmw4R2V0ZE9SZFAyUEpPWVM2Y29vSUttbjVFWFZXRDBQOVFTY1dBME9HYnoxUzRhTjVzTjE3VTJBUUl5TWF0TmZJaGc?oc=5",
+          "published_at": "2026-11-29 03:00"
         }
       ]
     },
@@ -688,7 +688,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-11-29 07:45",
+      "detected_at": "2026-11-29 20:44",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,14 +726,9 @@
       ],
       "sources": [
         {
-          "title": "수은, 두산에너빌리티 'SMR 공장' 신설에 7000억원 금융 지원 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOMjZiekxiUlJmWm0xQThnMmxkbTc5N2ZETDN1QjZ5WWViMnczcElmUTBLU0xTSlM4Qk5JcXQzYmZPVXNwSUJtd1pSS3MtNmVQYlk4Y0JFQ1NzdEZT?oc=5",
-          "published_at": "2026-11-29 00:25"
-        },
-        {
-          "title": "전력기기 3사 수주잔고 38조…효성중공업은 전면파업 - 자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TTmE1R1V4MDA1SUhCNGNoMU1nY3dDZU5YdGtQeTRuNXlMbk52anc1bTlpRTFFMERNaXd1MHhqU3dud3RRTVNhOEQxYUs2MVZjY3cwcVRJNDNyZHV0S0NpVnVGZHozS0U?oc=5",
-          "published_at": "2026-11-29 06:00"
+          "title": "[특별 인터뷰] 체코 원전 수주 숨은 공로자 홍영기 전 체코 대사 - 한국원자력신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QS1FaLXJNVGtRUDM5YnFIUTE5RW9LamNjV3UwU2g3bWlWQWxTRlAyV2dSUUkyZ0UzVkNKWXRiRUM1eHNDRUpaM1NDVlIyS2dxem51b0NtWloyZDdLRVU4NHdEbE80NFHSAWtBVV95cUxNSzFENXpoZ09fVEhqRlJLX2l3NlFNblVqRnJ2SFM0SlBpQ3BCVHItSlUtZ2FCTURpVXJtLVZrRXdFZmxqOERDcC1lejhXVE5XX0tMZS1TQWliNFJyQm1adEdnUUFFSkNmMzZ1SQ?oc=5",
+          "published_at": "2026-11-29 08:18"
         }
       ]
     }
