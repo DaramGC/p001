@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:45:02.720951+00:00",
+  "updated_at": "2026-12-06T07:54:20.903471+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -62,7 +62,7 @@
     {
       "id": "cal-01",
       "date": "2026-10-10",
-      "d_day": "D+56",
+      "d_day": "D+57",
       "country": "US",
       "event_name": "미국 9월 소비자물가지수 (CPI) 발표",
       "importance": "HIGH",
@@ -72,7 +72,7 @@
     {
       "id": "cal-02",
       "date": "2026-10-11",
-      "d_day": "D+55",
+      "d_day": "D+56",
       "country": "KR",
       "event_name": "한국은행 금융통화위원회 기준금리 결정",
       "importance": "HIGH",
@@ -82,7 +82,7 @@
     {
       "id": "cal-03",
       "date": "2026-10-16",
-      "d_day": "D+50",
+      "d_day": "D+51",
       "country": "US",
       "event_name": "미국 9월 소매판매 (Retail Sales)",
       "importance": "MEDIUM",
@@ -92,7 +92,7 @@
     {
       "id": "cal-04",
       "date": "2026-11-04",
-      "d_day": "D+31",
+      "d_day": "D+32",
       "country": "US",
       "event_name": "미국 연준 FOMC 정례회의 기준금리 결정",
       "importance": "HIGH",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-05 20:45",
+      "detected_at": "2026-12-06 07:54",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bXRqeTR5Q3Q4bW1kaTNaWmlCY1dJNl9UdVFTVlZNMWRwNDRHa1VVMncwakxTQzZzLURlNmtuTS11cFNZZTNsb00yQ3NRbVdTRDQwV2FRNzNYMGswN3c?oc=5",
-          "published_at": "2026-12-05 03:44"
+          "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓ - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5",
+          "published_at": "2026-12-05 00:53"
         },
         {
-          "title": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기 - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZjlQQ3ZORlVwZi1IYzJRamU0bW90c3FibDYxUGJVbFN2UXpPUXhuUlNsSjBXY2tzVXNnUkxqV1NPcXphWE9UVk9EUThiOXdiVkhTSFNvNW1Cbk1vaTlsY21INTl4bTBr0gFuQVVfeXFMUENXb3JIUUk3MWllQk5EZ2VmVGR5XzVPTEZPcVRBMnJNQnEyRDFxcmRrTDgwR1dNcnhOWWljS3B4bldOZlJ1dUp5MVZMZkQ2ZndibkpjMldqWHc5SFVSVmNHUHZEUzhmTU9DNU4tOEE?oc=5",
-          "published_at": "2026-12-05 01:12"
+          "title": "무협 \"내년 수출 1조 4천억 달러‥반도체·컴퓨터 30%대 증가\" - MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vU2JIeWw4TnVMZjNodFo4ZGQtT1FBNjByYXhtdHc5WXhoQ0ZDeTFqcXBLQlNnZUcyT3N6dG93aTlYRjdYY09Ha21iNkdiWWlWXzVGRnNMZWh3TGZQT2RDdlV4VXlxcU9LQ293LVpUTHN5d20x0gF0QVVfeXFMTU5KSUlOVDFjQmVJeGQ2ZWNGNHFyYy1KZ2lmWGU5cXlpNEpUMUN6T2syWGhRT3N1ODRkZWRUdU5ZaG5MTnctX1dic2hJUXJSLUxnNjI4d053cGQxSG4xb29PVzZXNS10RU5kVEt6bTZSM0JxTmQ?oc=5",
+          "published_at": "2026-12-06 02:45"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-05 20:45",
+      "detected_at": "2026-12-06 07:54",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,9 +623,14 @@
       ],
       "sources": [
         {
-          "title": "Fed rate trajectory in focus as inflation metrics soften",
-          "url": "https://www.reuters.com",
-          "published_at": "2026-12-05 20:45"
+          "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
+          "published_at": "2026-12-06 05:40"
+        },
+        {
+          "title": "[뉴욕환시-주간] 日 개입 경계감 지속…FOMC·CPI 소화 후 촉각 - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ITzJuaGNJQmRFWkhzZFJGYUZJUF9fd1hsQzZJTVBFZDl5dERzeUdkUERxZ0FBLTRzVUVMdzBpTmdSajJmTXZVaDcwamo2X21RMDFGZkZxR0MxMEI2MTJVZC1YVHZWZjkyY1NobHZ4SEU?oc=5",
+          "published_at": "2026-12-06 04:02"
         }
       ]
     },
@@ -635,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-05 20:45",
+      "detected_at": "2026-12-06 07:54",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -666,14 +671,9 @@
       ],
       "sources": [
         {
-          "title": "아틀라스 들어와서 사람 싹 없어진다?…현대차 회장이 밝힌 ‘사실은’ [이런뉴스] - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUjFpUkZJUlZFRGpCNUhLcHItSlAxbUExX3pzREVRMVlBV0E5VGd6YUM2OTBFTTg5SXpUamluaUgydDdqa2g2cmFhZ0xFOWVjM01CM1djOGtkR2c?oc=5",
-          "published_at": "2026-12-04 21:01"
-        },
-        {
-          "title": "[특징주] 배당 확대·원전 모멘텀 부 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xbWJMZmE5WWVZbkZSQWNRbk5hVERkT29CRThoRDdQUEp2ZW1qSEFNVjRPN3dpNU9YM3NJZnJXbl9vSHY2SVhmMEJQT05QVkVDTlBRdW9sN1hhTnBNVXFidjFkc1dvREtY?oc=5",
-          "published_at": "2026-12-05 17:41"
+          "title": "‘금융자산 10억이상’ 50만명 돌파…“향후 유망 투자처 1위도 주식” - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNDZYLW1YbW5EclBYMVhwYV94SjMzMGhXZUVRRkpBWkVxQUpia2lyT09pUTFTR1JzOEZrR2VlT3lXWURLY1AtNHFxcmFGZFREM0JGRl9iUmNLak9CSW45ZTlTTHpsYnM?oc=5",
+          "published_at": "2026-12-06 02:12"
         }
       ]
     },
@@ -683,7 +683,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-05 20:45",
+      "detected_at": "2026-12-06 07:54",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,14 +721,14 @@
       ],
       "sources": [
         {
-          "title": "[특징주] 배당 확대·원전 모멘텀 부 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xbWJMZmE5WWVZbkZSQWNRbk5hVERkT29CRThoRDdQUEp2ZW1qSEFNVjRPN3dpNU9YM3NJZnJXbl9vSHY2SVhmMEJQT05QVkVDTlBRdW9sN1hhTnBNVXFidjFkc1dvREtY?oc=5",
-          "published_at": "2026-12-05 17:41"
+          "title": "[특징주] 삼성SDI·LG에너지솔루션 강 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vY25jYUQxVnM0TXpuMzJoTk0wR1VwN3J0cjBrUWZoVmhIaXg5TldETG43Y3g5Z3M3RzhFVEpHd09McjJFMUF2eGpBRTE2ZVAwSkt5RmxYd0toY1ZrNEZpbi1uUkZsOElD?oc=5",
+          "published_at": "2026-12-05 18:51"
         },
         {
-          "title": "[美특징주]코히런트, AI 인프라 투자 둔화 우려에 주가 8%↓ - 이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGFzYmo1eGhwNnpObE4xM3U5Qm93b2doSkVGeVMwQzhtMVNYYXh4MDZhLXYyZnBITlEwVDcyMUxIa2RiWVNuaVZSU2lNNk03WU9PVndwWnpqZXJJRHR6X29YMEQ0NTVzNFJWUzExd1drVWlhMWRZaG42S1Z1UVFmcw?oc=5",
-          "published_at": "2026-12-04 20:45"
+          "title": "[ET특징주]한국전력, 3분기 어닝 쇼크에 하락세 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOWmlISHQtWlFmTFBXS29Ic192bHJwS0pPVVZyTWt5M2pjSjRzWnNMcFBMMkJLeUw1cjhwcGVrbE0tUVF1MGw5aEUwSjhpS2tjYUE4ZFNuM2hrRlFQQXpXTWZkdzZFX1ZCX19EcFBfVG42Z1FLa3d3eld1RFJvajRCakdOSURhN2NqdTJzOGk4ZTBYX2NOTEtxcUcwbWZRQl9faUQxeDZ5V3FBMmFNYlY4VlU3VFhERld2VHpoQzNaS0dCeWhrNnNOZENrbkY2VnRUcGRidElkOEdSa1l1RTF1bDVVMnFWVXI5dlBWWEh5MFdqM01pUFI4QXRLdFlhOTdTSXJTUzlodl92by1ob0hGOUhVMEY1U3VyODZwRW5pTUxKaXpQd3hlSFR4eVppdmZ2UEM2NEZkYzh2MWs1M0RuX2thU2N1U1NEWkhCNHI5eVpLWmlHOTBHcmJqZGFFTUlvNkVtcW9TMWVXQVBwdF9aeW5PR01kMFFtZUt1RG1OdXFsQjRheEF5bzRfSktxaVp3SEhGeUVsQ3d6UzEydkNLYXJUQy1mWmxuVktTY2VXRkFRMjc1c3B0Q3kyZmtKaGNGUWdwaDhnOFkzVGw1a0U2enZXUHZjTVF3ZWJPSmRPTEhLMVVkbW9ha1ROeDdQYzFVLTJRMU1xTW14Sl9HaXJ3THVvVWh6UEFSWUl3MW45MmRZT3lhbzk5T3l2T0tJbE50Sk5zVnN1S2NodTZJaExMZU5RTUN0NkJiUzF6Qk5TbDU1SjdiMHdlbGJQSHdLVHRZb2NiVEpWMFE1YkU4eEw1Ql8xT00wNEhlRGJhWEM4aC1ZdUtoUmExRjZSQjFGNTB6am8xaV9VYzY0Vy0tLW5kVmFuN2tZdDhUM082M0ZzYjQ3ZDk1R1p5REpjSWlFUjR0RWl1R1UwQWoydktieGR6ZA?oc=5",
+          "published_at": "2026-12-05 10:48"
         }
       ]
     }
