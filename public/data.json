@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:54:20.903471+00:00",
+  "updated_at": "2026-12-06T20:46:21.617517+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -32,8 +32,8 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,322.70",
-      "change": "+0.44%",
+      "price": "1,318.08",
+      "change": "+0.09%",
       "is_up": true
     },
     {
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-06 07:54",
+      "detected_at": "2026-12-06 20:46",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,9 +575,9 @@
       ],
       "sources": [
         {
-          "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓ - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5",
-          "published_at": "2026-12-05 00:53"
+          "title": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사 - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMlRhMGdkdHJEM1hBQkVWY2hnakJxaXZ6Yi1ib09uaUxfaXNTTS1sbGN2NkdxMTFrRXc2Sk1RNDhOTHRTbm5jNXpFRklVcENnUVR4Ym1sRERSYzRCRHFtekZNRWV4ZHM3SHI3YnNpNEE?oc=5",
+          "published_at": "2026-12-04 22:01"
         },
         {
           "title": "무협 \"내년 수출 1조 4천억 달러‥반도체·컴퓨터 30%대 증가\" - MBC 뉴스",
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-06 07:54",
+      "detected_at": "2026-12-06 20:46",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,9 @@
       ],
       "sources": [
         {
-          "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수 - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5",
-          "published_at": "2026-12-06 05:40"
-        },
-        {
-          "title": "[뉴욕환시-주간] 日 개입 경계감 지속…FOMC·CPI 소화 후 촉각 - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ITzJuaGNJQmRFWkhzZFJGYUZJUF9fd1hsQzZJTVBFZDl5dERzeUdkUERxZ0FBLTRzVUVMdzBpTmdSajJmTXZVaDcwamo2X21RMDFGZkZxR0MxMEI2MTJVZC1YVHZWZjkyY1NobHZ4SEU?oc=5",
-          "published_at": "2026-12-06 04:02"
+          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못‥대폭 인하 필요\" - MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxZk1BX0x5YjRHT0lKYWc5WGROWnprckZ5dnhFZ0luQnRvaC03bTFBU2doeGFERmFJX3dHcXhPMGwtWC1oNmMyNEF0cWJ1SWw2VDcta0hvVkpObmEyRDVncFpaWDJFOGtGT2s5ZU9zNW4zNHFD0gF0QVVfeXFMT3Q1SnBIM0tWU2VpaDRvbnNnbEJrR1J2YjBOSE5ySlJVTTN4c1VVX21ocmZYalNVZ2FROHBRY1lkUE5UWWM2ZnlOc1M3V1FBR3B6MkhYV19oLU1EbnM1QWdFeDZ6SFNWMVlaTEZqZVRoaDJnRWs?oc=5",
+          "published_at": "2026-12-06 19:27"
         }
       ]
     },
@@ -640,7 +635,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-06 07:54",
+      "detected_at": "2026-12-06 20:46",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,9 +666,9 @@
       ],
       "sources": [
         {
-          "title": "‘금융자산 10억이상’ 50만명 돌파…“향후 유망 투자처 1위도 주식” - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNDZYLW1YbW5EclBYMVhwYV94SjMzMGhXZUVRRkpBWkVxQUpia2lyT09pUTFTR1JzOEZrR2VlT3lXWURLY1AtNHFxcmFGZFREM0JGRl9iUmNLak9CSW45ZTlTTHpsYnM?oc=5",
-          "published_at": "2026-12-06 02:12"
+          "title": "금융자산 10억 이상 강원 부자 8,800명⋯1년 새 19% 늘었다 - 강원일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBib1JrdFhIWDZtdERPYW82T2VwbUlvNUFIWmpERUthTHBhSnV0U3dWemNkR2xsMmhBa05sSnpQbUswQVlBSS1hNU9SOUZXczJZSm51cFY5ejBrMVE?oc=5",
+          "published_at": "2026-12-06 15:00"
         }
       ]
     },
@@ -683,7 +678,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-06 07:54",
+      "detected_at": "2026-12-06 20:46",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,14 +716,9 @@
       ],
       "sources": [
         {
-          "title": "[특징주] 삼성SDI·LG에너지솔루션 강 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vY25jYUQxVnM0TXpuMzJoTk0wR1VwN3J0cjBrUWZoVmhIaXg5TldETG43Y3g5Z3M3RzhFVEpHd09McjJFMUF2eGpBRTE2ZVAwSkt5RmxYd0toY1ZrNEZpbi1uUkZsOElD?oc=5",
-          "published_at": "2026-12-05 18:51"
-        },
-        {
-          "title": "[ET특징주]한국전력, 3분기 어닝 쇼크에 하락세 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOWmlISHQtWlFmTFBXS29Ic192bHJwS0pPVVZyTWt5M2pjSjRzWnNMcFBMMkJLeUw1cjhwcGVrbE0tUVF1MGw5aEUwSjhpS2tjYUE4ZFNuM2hrRlFQQXpXTWZkdzZFX1ZCX19EcFBfVG42Z1FLa3d3eld1RFJvajRCakdOSURhN2NqdTJzOGk4ZTBYX2NOTEtxcUcwbWZRQl9faUQxeDZ5V3FBMmFNYlY4VlU3VFhERld2VHpoQzNaS0dCeWhrNnNOZENrbkY2VnRUcGRidElkOEdSa1l1RTF1bDVVMnFWVXI5dlBWWEh5MFdqM01pUFI4QXRLdFlhOTdTSXJTUzlodl92by1ob0hGOUhVMEY1U3VyODZwRW5pTUxKaXpQd3hlSFR4eVppdmZ2UEM2NEZkYzh2MWs1M0RuX2thU2N1U1NEWkhCNHI5eVpLWmlHOTBHcmJqZGFFTUlvNkVtcW9TMWVXQVBwdF9aeW5PR01kMFFtZUt1RG1OdXFsQjRheEF5bzRfSktxaVp3SEhGeUVsQ3d6UzEydkNLYXJUQy1mWmxuVktTY2VXRkFRMjc1c3B0Q3kyZmtKaGNGUWdwaDhnOFkzVGw1a0U2enZXUHZjTVF3ZWJPSmRPTEhLMVVkbW9ha1ROeDdQYzFVLTJRMU1xTW14Sl9HaXJ3THVvVWh6UEFSWUl3MW45MmRZT3lhbzk5T3l2T0tJbE50Sk5zVnN1S2NodTZJaExMZU5RTUN0NkJiUzF6Qk5TbDU1SjdiMHdlbGJQSHdLVHRZb2NiVEpWMFE1YkU4eEw1Ql8xT00wNEhlRGJhWEM4aC1ZdUtoUmExRjZSQjFGNTB6am8xaV9VYzY0Vy0tLW5kVmFuN2tZdDhUM082M0ZzYjQ3ZDk1R1p5REpjSWlFUjR0RWl1R1UwQWoydktieGR6ZA?oc=5",
-          "published_at": "2026-12-05 10:48"
+          "title": "Global power grid supercycle drives electrification giants to record backlogs",
+          "url": "https://www.bloomberg.com",
+          "published_at": "2026-12-06 20:46"
         }
       ]
     }
