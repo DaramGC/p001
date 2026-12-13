@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:45:00.934793+00:00",
+  "updated_at": "2026-12-13T21:59:56.319555+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -32,8 +32,8 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,323.70",
-      "change": "-0.33%",
+      "price": "1,324.97",
+      "change": "-0.24%",
       "is_up": false
     },
     {
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-13 04:45",
+      "detected_at": "2026-12-13 21:59",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,9 @@
       ],
       "sources": [
         {
-          "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1neW44VnBLLUQxdUIxSEhtbHU4SWZkbXBSdjZqamI0TElYaUdORlJXWld5a0poRzNtaXNsc1E1X0ZMUHE4YWVVb1FqMVlfR3FMQ1ZfU09xbktZMkE?oc=5",
-          "published_at": "2026-12-12 22:05"
-        },
-        {
-          "title": "엔비디아, AI 서버 안 팔고 빌려준다 - 디일렉",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cDcxRGNqX2FQYURvTER6d2xnQmlkaElSV2ZyYnVFUWhTNUd5cVJNRmdOXy15UkNkcE44LS0wN21UUGlwbnZQQVRJaTdTdDZpYnUtOEp1RjRFcjZobEtTSmNCSWZnZw?oc=5",
-          "published_at": "2026-12-12 15:05"
+          "title": "[중국 특징주] 화웨이, 최초 매출 1조위안 돌파 전망…AI칩 출하량 10배 성장 목표 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6bm5BeUVReVdjQkhFajNLTy1QZndEbG1WM1NlU1dXRFMzZjdiQlpuVnVqcEhJNFloWDVjY1RhZHE2SGJJSDZXUW1fTE5TN2hHUnlwX2dlS1BkODdx?oc=5",
+          "published_at": "2026-12-13 13:48"
         }
       ]
     },
@@ -592,7 +587,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-13 04:45",
+      "detected_at": "2026-12-13 21:59",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +618,14 @@
       ],
       "sources": [
         {
-          "title": "급전 창구 '마통' 덮친 고금리…\"5% 이자, 7%대로 뛰었다\" - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GZm5NazRDYUk2MHp3OGItdkl0Q0hZVTh6NFlzd3hoR18ySWhvbFdVVHZESTVyTzRRWm1uc0cwLUlJZVF6N3VvSDJycmpJZ3V0U0NvaUJLTXA4aWZBSFFUa2ZR?oc=5",
-          "published_at": "2026-12-12 21:20"
+          "title": "성장 둔화하는데 물가는 여전히…‘진퇴양난’ 美 연준 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50eDZWamRSWEc5NWlCUEdSbXM4X0NGakJLM0p6WDVBY1dYUDBKay04ZFppeFNOaGJ2cW56Zko2QkFVVV9ScDVySTNkZVpxeW9VTGc?oc=5",
+          "published_at": "2026-12-13 02:23"
         },
         {
-          "title": "‘적자생존 시장’이 온다…원인은 미 연준 - CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXBFVWc1aWFyaWZkZG12bEpuS3RZb25xeVpVT3V2dE96TWNJZVZoNlRyNm5DRnhvcFZGb2lDYm5NZ1lBbjJUVl8ycDJhMEl5bllnY2NLNGRUY01ZSWRwajJNazVvLUVSbUpUb19nVk0tV092V3g4TnVZN3hMRkNvdjltalg0aFJKMDdiOUg2dk1iNTh1SlBiT2NZQTNTZw?oc=5",
-          "published_at": "2026-12-12 15:00"
+          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+          "published_at": "2026-12-11 19:52"
         }
       ]
     },
@@ -640,7 +635,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-13 04:45",
+      "detected_at": "2026-12-13 21:59",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,9 +666,9 @@
       ],
       "sources": [
         {
-          "title": "정부 \"고위험시스템부터 양자내성암호로\"…금융·결제 우선 권고 - 연합뉴스 한민족센터",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PT2t3cTVPYTJrRjFkRkNvM2NXNVo0elpqTG90WURLSm1HdEpVR2pTSXRsSlVkMmpIMlF6UWFXQmRNa1pWMzhVNmppd3BSZkItTEJPQ0UzZWkxQ29FcVBMcUxKZ1hoZkN5ZHJVZ1VDaE5IWXRq?oc=5",
-          "published_at": "2026-12-12 22:00"
+          "title": "밸류업 지수 리밸런싱 앞두고 금융·자동차 저PBR주 매수세 집중",
+          "url": "https://news.google.com",
+          "published_at": "2026-12-13 21:59"
         }
       ]
     },
@@ -683,7 +678,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-13 04:45",
+      "detected_at": "2026-12-13 21:59",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,14 +716,9 @@
       ],
       "sources": [
         {
-          "title": "현대건설, 불가리아 코즐로두이 원전 설계 추가 수주 - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDUyX0x6ajA1WU5SaGRYMno5ek1EMXVkaWpqWDBDalFVZWtmUGpXZ0ZKSDlPOVBRdGI5R0FfWEotRlBJR29mWFY1VkV4YWhyRG0yanc3Q2JmempWbi1LTWV6cjNkSXYtQmY1dG4wNy15OXJFdGp1akJRZVhvMXNtSlVSS0xyQ08y?oc=5",
-          "published_at": "2026-12-13 01:09"
-        },
-        {
-          "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주에 한발 더 - 디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tWHVJNndfOXNCNXg3UEVtaUE4YkNLSFU2elJCUFZfeHN5VDVtdVNuRU5kbE1xX05GYjhkU1kyaVVUTVJaUGRRRWNrNEZvRWlQek1LTEx1MWNJM003MkZsRzdBTjQ?oc=5",
-          "published_at": "2026-12-13 03:37"
+          "title": "[중국 특징주] 원동주식, 태국에 '데이터센터·로봇·에너지' 생산기지 3곳 건설 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OemxHdkU4MHp6LTRxSU52NFAxaVk1RV9MUDRSNFl4TUVQRjY1Y3FuZFZ1YmpfaWd6VjFtTzdSUTNySS04QXMzUTd3TDVaVnZGbkpYV0dnOU1IeEQ2?oc=5",
+          "published_at": "2026-12-13 21:40"
         }
       ]
     }
