@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T06:15:27.506766+00:00",
+  "updated_at": "2026-12-17T13:34:31.088784+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
       "display": "KOSPI",
-      "price": "5,141.93",
-      "change": "+2.31%",
+      "price": "5,153.66",
+      "change": "+2.54%",
       "is_up": true
     },
     {
       "name": "코스닥",
       "display": "KOSDAQ",
-      "price": "740.02",
-      "change": "+1.42%",
+      "price": "743.46",
+      "change": "+1.89%",
       "is_up": true
     },
     {
@@ -32,8 +32,8 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,345.48",
-      "change": "-0.64%",
+      "price": "1,345.53",
+      "change": "-0.63%",
       "is_up": false
     },
     {
@@ -46,15 +46,15 @@
     {
       "name": "변동성(VIX)",
       "display": "VIX",
-      "price": "23.77",
-      "change": "-6.34%",
+      "price": "21.98",
+      "change": "-7.45%",
       "is_up": false
     },
     {
       "name": "WTI 유가",
       "display": "WTI Oil",
-      "price": "$80.01",
-      "change": "+0.43%",
+      "price": "$80.52",
+      "change": "+0.75%",
       "is_up": true
     }
   ],
@@ -112,9 +112,9 @@
         {
           "symbol": "000660",
           "name": "SK하이닉스",
-          "change": "+4.00%",
+          "change": "+5.87%",
           "role": "HBM3E 글로벌 독점 공급",
-          "current_price": "1,223,000"
+          "current_price": "1,245,000"
         },
         {
           "symbol": "NVDA",
@@ -126,9 +126,9 @@
         {
           "symbol": "042700",
           "name": "한미반도체",
-          "change": "+4.38%",
+          "change": "+5.37%",
           "role": "듀얼 TC 본더 장비 독점",
-          "current_price": "178,800"
+          "current_price": "180,500"
         }
       ]
     },
@@ -143,16 +143,16 @@
         {
           "symbol": "267260",
           "name": "HD현대일렉트릭",
-          "change": "+3.97%",
+          "change": "+5.86%",
           "role": "북미 초고압 변압기 최대 수혜",
-          "current_price": "550,000"
+          "current_price": "560,000"
         },
         {
           "symbol": "010120",
           "name": "LS ELECTRIC",
-          "change": "+3.26%",
+          "change": "+3.94%",
           "role": "배전반 및 IDC 전력 솔루션",
-          "current_price": "152,000"
+          "current_price": "153,000"
         },
         {
           "symbol": "GE",
@@ -174,16 +174,16 @@
         {
           "symbol": "196170",
           "name": "알테오젠",
-          "change": "+0.28%",
+          "change": "+0.45%",
           "role": "SC 제형 변경 플랫폼 독점력",
-          "current_price": "177,500"
+          "current_price": "177,800"
         },
         {
           "symbol": "141080",
           "name": "레고켐바이오",
-          "change": "+0.15%",
+          "change": "+0.45%",
           "role": "차세대 ADC 링커 기술수출",
-          "current_price": "66,800"
+          "current_price": "67,000"
         },
         {
           "symbol": "LLY",
@@ -205,23 +205,23 @@
         {
           "symbol": "105560",
           "name": "KB금융",
-          "change": "+1.25%",
+          "change": "+1.55%",
           "role": "주주환원율 40% 도달 선언",
-          "current_price": "137,400"
+          "current_price": "137,800"
         },
         {
           "symbol": "138040",
           "name": "메리츠금융지주",
-          "change": "+4.03%",
+          "change": "+4.28%",
           "role": "주주환원 모범 지주사",
-          "current_price": "123,900"
+          "current_price": "124,200"
         },
         {
           "symbol": "005380",
           "name": "현대차",
-          "change": "-0.75%",
+          "change": "+0.19%",
           "role": "인도 법인 상장 배당 재원",
-          "current_price": "264,000"
+          "current_price": "266,500"
         }
       ]
     },
@@ -236,16 +236,16 @@
         {
           "symbol": "012450",
           "name": "한화에어로스페이스",
-          "change": "-3.66%",
+          "change": "-2.44%",
           "role": "K9/천무 유럽 수주 주도",
-          "current_price": "631,000"
+          "current_price": "639,000"
         },
         {
           "symbol": "079550",
           "name": "LIG넥스원",
-          "change": "-2.25%",
+          "change": "-1.00%",
           "role": "유도무기 비궁/천궁 수출",
-          "current_price": "391,000"
+          "current_price": "396,000"
         }
       ]
     },
@@ -260,9 +260,9 @@
         {
           "symbol": "373220",
           "name": "LG에너지솔루션",
-          "change": "-0.28%",
+          "change": "+0.14%",
           "role": "북미 ESS 전용 라인 전환",
-          "current_price": "358,500"
+          "current_price": "360,000"
         },
         {
           "symbol": "TSLA",
@@ -315,16 +315,16 @@
         {
           "symbol": "454910",
           "name": "두산로보틱스",
-          "change": "+2.55%",
+          "change": "+3.65%",
           "role": "협동로봇 라인업 확장",
-          "current_price": "56,200"
+          "current_price": "56,800"
         },
         {
           "symbol": "277810",
           "name": "레인보우로보틱스",
-          "change": "-1.61%",
+          "change": "-0.71%",
           "role": "휴머노이드 양산 협업",
-          "current_price": "551,000"
+          "current_price": "556,000"
         }
       ]
     }
@@ -339,12 +339,12 @@
       "catalyst_type": "TECH_ORDER",
       "title": "글로벌 2나노 GAA 선단 파운드리향 차세대 ALD 증착 장비 독점 공급 개시",
       "summary": "반도체 회로 미세화 한계로 게이트올어라운드(GAA) 구조가 필수가 되면서 박막을 원자 단위로 정밀 도포하는 ALD 장비 수요가 폭증하고 있습니다.",
-      "change_rate": "+8.57%",
+      "change_rate": "+11.52%",
       "thesis": "기존 CVD 공정으로는 불가능한 2나노 나노시트 단차 피복성을 동사 원자층증착(ALD) 기술이 단독 충족하여 해외 파운드리향 납품 시작.",
       "financial_impact": "장비당 판매단가(ASP)가 전세대 대비 약 25% 상승하였으며, 2026년 하반기 파운드리 신규 라인 가동과 함께 전사 영업이익률 18%대 복귀 전망.",
       "competitive_edge": "국내 최대 반도체 전공정 포트폴리오 보유 및 고객사 2나노 R&D 단계부터 공동 개발한 독점 특허 해자.",
       "risks_to_watch": "글로벌 선단 파운드리 업체의 2나노 양산 일정 지연 시 장비 입고 스케줄 순연 가능성.",
-      "current_price": "77,300"
+      "current_price": "79,400"
     },
     {
       "symbol": "141080",
@@ -355,12 +355,12 @@
       "catalyst_type": "BIO_PIPELINE",
       "title": "차세대 ADC(항체약물접합체) 플랫폼 얀센향 글로벌 임상 1상 진입 및 마일스톤 수령",
       "summary": "동사의 독자적 'ConjuALL' 링커 플랫폼이 적용된 파이프라인의 글로벌 임상이 가속화되며 단계별 마일스톤 유입이 가시화되고 있습니다.",
-      "change_rate": "+0.15%",
+      "change_rate": "+0.45%",
       "thesis": "표적 암세포에서만 약물이 선택적으로 방출되는 안전성 높은 링커 기술을 인정받아 글로벌 빅파마 대상 누적 8조원대 기술수출 계약 체결 완료.",
       "financial_impact": "2026년 내 약 450억원 규모의 임상 진척 마일스톤이 순차적으로 계상되어 별도 기준 흑자 기조 안착 예상.",
       "competitive_edge": "혈중 안정성이 뛰어난 링커와 독자 톡신(Payload) 조합으로 글로벌 경쟁사(시젠, 다이이찌산쿄) 대비 독성 부작용 최소화 입증.",
       "risks_to_watch": "글로벌 경쟁 ADC 후보물질들의 임상 데이터 발표에 따른 단기 섹터 센티먼트 변동성.",
-      "current_price": "66,800"
+      "current_price": "67,000"
     },
     {
       "symbol": "403870",
@@ -371,12 +371,12 @@
       "catalyst_type": "TECH_PATENT",
       "title": "HBM 및 첨단 로직 공정 필수 고압 수소 어닐링 장비 독점력 지속",
       "summary": "반도체 계면의 트랜지스터 결함을 100% 고압 수소 환경에서 열처리하는 전공정 장비 수요가 미세화 진행에 따라 필수 불가결해지고 있습니다.",
-      "change_rate": "+4.30%",
+      "change_rate": "+5.85%",
       "thesis": "초미세 공정일수록 게이트 절연막 계면 결함이 주 결함 요인이 되며, 저온(450도 이하) 고압 수소 어닐링을 구현할 수 있는 유일한 장비사.",
       "financial_impact": "영업이익률이 무려 52%에 달하는 초고수익 구조를 지속하며, 메모리 제조사들의 1b D램 및 첨단 HBM 라인 증설에 따라 2026년 사상 최대 실적 경신 전망.",
       "competitive_edge": "고압 가스 안전 인증 및 원천 특허를 통한 강력한 진입 장벽으로 대체재 부재.",
       "risks_to_watch": "후발 장비사들의 특허 무효화 소송 결과 및 양산 평가 진척 여부 지속 모니터링 필요.",
-      "current_price": "43,650"
+      "current_price": "44,300"
     },
     {
       "symbol": "095610",
@@ -387,12 +387,12 @@
       "catalyst_type": "SUPPLY_CONTRACT",
       "title": "메모리 제조사 레거시 팹 가동률 정상화 및 첨단 박막 증착 장비 수주 턴어라운드",
       "summary": "국내 메모리 양사의 감산 종료와 선단 공정 전환 투자가 동시에 집행되면서 건식 식각 및 박막 장비 납품이 급격한 회복세에 접어들었습니다.",
-      "change_rate": "+12.88%",
+      "change_rate": "+15.37%",
       "thesis": "낸드 적층 단수 증가 및 D램 커패시터 증착 공정에 필수적인 PECVD/Gas Etch 장비의 고객사 발주가 전분기 대비 40% 이상 반등.",
       "financial_impact": "2025년 마진 압박 구간을 벗어나 2026년 분기별 매출 800억원 이상, 영업이익률 두 자릿수 턴어라운드 확실시.",
       "competitive_edge": "삼성전자 및 SK하이닉스 양사 모두를 주요 고객사로 확보하여 CAPEX 재개 시 가장 빠른 실적 레버리지 발생.",
       "risks_to_watch": "낸드 플래시 메모리 시장의 완제품 가격 회복 속도 및 감산 정책 변화.",
-      "current_price": "99,900"
+      "current_price": "102,100"
     },
     {
       "symbol": "084370",
@@ -403,12 +403,12 @@
       "catalyst_type": "TECH_ORDER",
       "title": "차세대 1b D램 및 3D 낸드용 LPCVD 저압 화학증착 장비 수주 급증",
       "summary": "박막의 균일도와 스텝 커버리지가 탁월한 저압 화학증착 장비의 글로벌 탑티어 공급 지위를 강화하고 있습니다.",
-      "change_rate": "+6.18%",
+      "change_rate": "+8.06%",
       "thesis": "외산 장비(도쿄일렉트론, 램리서치)가 독점하던 질화막/산화막 증착 공정을 성공적으로 국산화하여 주요 메모리사 채택률 급상승.",
       "financial_impact": "차세대 선단 공정 침투율 확대로 연간 매출 4,000억원 및 영업이익 800억원대 도달 가시화.",
       "competitive_edge": "싱글 웨이퍼 LPCVD 분야에서 세계 최고 수준의 박막 제어 기술력 보유.",
       "risks_to_watch": "주요 고객사의 설비투자 집행 시기 이연에 따른 분기 실적 변동성.",
-      "current_price": "79,000"
+      "current_price": "80,400"
     },
     {
       "symbol": "397030",
@@ -419,12 +419,12 @@
       "catalyst_type": "BIO_PIPELINE",
       "title": "지속형 알부민 바인더 플랫폼 'SAFA' 기반 자가면역질환 신약 기술수출 성과 가시화",
       "summary": "약물의 체내 반감기를 획기적으로 늘려주는 SAFA 플랫폼을 기반으로 다국적 제약사향 공동연구 및 마일스톤 계약이 순항 중입니다.",
-      "change_rate": "+0.49%",
+      "change_rate": "+0.86%",
       "thesis": "인체 알부민과 결합하여 투약 주기를 주 1회에서 월 1회로 개선하는 플랫폼의 임상적 유효성이 확인되며 글로벌 L/O 협상 유리.",
       "financial_impact": "체결된 기술수출 계약금 및 후속 마일스톤 유입으로 바이오텍 특유의 자금 조달 리스크 완전 해소.",
       "competitive_edge": "항체 단편에 알부민 바인더를 융합하는 독창적 플랫폼으로 다양한 타깃 단백질에 무제한 확장 가능.",
       "risks_to_watch": "파트너사의 글로벌 임상 2상 진입 일정 및 데이터 발표 결과.",
-      "current_price": "16,340"
+      "current_price": "16,400"
     },
     {
       "symbol": "437730",
@@ -435,12 +435,12 @@
       "catalyst_type": "TECH_ORDER",
       "title": "모터·감속기·제어기 일체형 스마트 액추에이터 독점 공급 및 방산 드론 납품 확대",
       "summary": "로봇 관절 및 방산 무인화 장비의 핵심인 '3-in-1 일체형 액추에이터'의 대량 양산 능력을 확보하여 고객사 러브콜이 이어지고 있습니다.",
-      "change_rate": "+0.99%",
+      "change_rate": "+2.11%",
       "thesis": "개별 부품을 조립하던 기존 방식 대비 부피 30% 축소, 전력 효율 20% 향상시킨 일체형 구동 모듈로 로봇·방산 납품 확정.",
       "financial_impact": "현대차그룹 로봇 라인업 및 국내 방산 대기업향 납품 시작으로 2026년 수주잔고 1조원 돌파 전망.",
       "competitive_edge": "소프트웨어 제어 알고리즘과 정밀 하드웨어 모터 설계를 단일 패키지로 내재화한 국내 유일 기업.",
       "risks_to_watch": "원자재(희토류 영구자석 등) 가격 급등에 따른 원가율 상승 가능성.",
-      "current_price": "81,400"
+      "current_price": "82,300"
     },
     {
       "symbol": "SMCI",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-17 06:15",
+      "detected_at": "2026-12-17 13:34",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
+          "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
+          "published_at": "2026-12-16 23:00"
+        },
+        {
           "title": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급 - 연합뉴스",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZHVIN3d0cUtGaXU3S2kyLXVLaFdDYS1HMzN1Nl9BbWQxUHhVNUsxNDk1NDFZV2ZydlpvSjAxdjU4VkFDWXE1NGhtdWdOR1Jpd1EzUlV4X2YweGPSAWBBVV95cUxOSkFvWHFtcjBDcklqVDBVWUhiZHdNaGxvOXRTOG5WZWlPb2h5MjItMnp1WW1ocWY1UnRHMHlWZUVHUkxEbVpPRHFQejgwY2NIcmxCTkg4Z18yNzA0S3ZzNVg?oc=5",
           "published_at": "2026-12-16 20:10"
-        },
-        {
-          "title": "워싱턴포스트 “중국군, 비밀 기지에 엔비디아칩 배치 시도” - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iUHl3bHh6YWE1VTJHcVU5a05SeFdUc2RDdWZ0bjBmVEU5YXhFTnlXdFFmVmlVMW1VY2FZMS1YdnBEakJiZmM4eWRWR2YwRVlCZ1MxWE0xeEMyUEk?oc=5",
-          "published_at": "2026-12-17 03:03"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-17 06:15",
+      "detected_at": "2026-12-17 13:34",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
+          "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원 - 한국무역협회-KITA.NET",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGtxcFJheW8tUjlVN3NOdDhPTzlYN1JvN1ZyMDBPODdZWVQ1RmxCblBlMmRRU0ZfVVpWMV9iR2YyV1R2Mmp5X3ZmUWlrejdoM2NBeUIxeVNET2JmOERCVTBxamtqX25BcVFSZ1RpU0lVQ0xWU29JZUU4RWtYTWdrMkNaQzJqTXQ1b0lxYnA5Y0o0YXlIaDc2QXVuTGNmVk1hSUpBNGs4aHYzdEZkdVFYbk13eVpjdGNXRGttNUQzdEJmcUQ3RGNYbHFZYmpIa0RkcDBsNzRn?oc=5",
+          "published_at": "2026-12-17 09:30"
+        },
+        {
           "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
           "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
           "published_at": "2026-12-15 20:34"
-        },
-        {
-          "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-          "published_at": "2026-12-14 14:31"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-17 06:15",
+      "detected_at": "2026-12-17 13:34",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,14 +671,14 @@
       ],
       "sources": [
         {
-          "title": "현대차그룹, 부사장·전무 승진자 33% 확대… 완성차 경쟁력·신사업 강화 - Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Kb0hIWDRZbDBTd3I4cW9XZE4xU2kzczBvRkpzN25QMFZmMXlWNjZqQk9meWh3REs2UzNDdng5X3k0RG82aUduRVlhQmFZNDhPNC04R3FXZVZUM0VZSTBWV0s4d2d6WXNYdlZBZFJ2bHdoYzk2Vm1KUHgySVJleGPSAZMBQVVfeXFMTWVNbVBFU041bGpyZXJOMndkbGxTNjlWRW96eWxSNFBOS29uUE4yZDlSZVJDNEEyXzJPSFZhY3pUZlRVdjRxVHMya3NzWDlXY2tUV1N6YnZ0LVlJMVd6SDJmb3dIbHp4d254Xy1ocUYzbkxJTjVuTzFyakpDWXF4TnZXc3BnaXJsLUt3RURhRzdmZmdr?oc=5",
-          "published_at": "2026-12-17 02:09"
+          "title": "[특징주] 실적 개선·주주환원 기대감에 지주사 강세 마감(종합) - 매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tM05FeTdnRmh6YXpOcl9hUWNNa3RrT0h5cU9LS1hPcFFzZnBTek1TZ1pSd0d2cnN6X0gtVlItcFl1eXdvQUdUVWdhVDdhZFNYdkE?oc=5",
+          "published_at": "2026-12-17 06:59"
         },
         {
-          "title": "오픈AI, 연이은 금융권 해킹에 \"방어할 시간 있다\" - KB Think",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IM0NpLU8yTi1waXZRUEtMcmVWeEUxVUh1OWtJdzdIbWJzaXhFWnFadUw2MDJ1Yjl4MDV4bVdjWVc2bExMZkQtdnhuamEzaXhyalYwa3ltTzZWUXMtMy1YelBDS1JTSjJtWDhIci1EalFUQQ?oc=5",
-          "published_at": "2026-12-17 01:30"
+          "title": "[ETF 특징주] 뱅가드 고배당 펀드 VYM 최대 비중은 '반도체주' - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rbUdhUWNndVVjbWQtdVVKdkg0d1ZPVnl0SHB3WXhWVDhnRGlPcWZCQk5ZVFdTV3BWMXQ5X1dlZFZMb3IwLXRQVXNBdWJacUE2dWkxZ1Z6c2djanI4?oc=5",
+          "published_at": "2026-12-17 07:01"
         }
       ]
     },
@@ -688,7 +688,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-17 06:15",
+      "detected_at": "2026-12-17 13:34",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,21 +726,16 @@
       ],
       "sources": [
         {
-          "title": "[특징주] 삼전·닉스 장 초반 강세…美 AI주 급등 마감 - 에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MS1ZtSjdpWm54QkRTSjI1MkVJd1lnNXExMWx6RjM0cHNFVmNMV2JRQmQ4S3lYbHJzaFpZLUNGVFJjSnJUMWVJU2QzeS1YelVDZzJtdlBoVUh3V1E?oc=5",
-          "published_at": "2026-12-17 00:25"
-        },
-        {
-          "title": "[미국 특징주] 송유관 업계, 미 의회에 에너지 수송 규정 개편 압박 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiMlU3c0U4c2pwZjE1aGtQSDdBdlFySG1kLWpMbGFxNnEyelhxSURsNWhjWkEyWDNyU1h0a2pSakpLQ0pFS2hPNGtNZ0VvWWRYUEIzZ0h0bDE3eDlz?oc=5",
-          "published_at": "2026-12-17 04:17"
+          "title": "[속보] 원전 공론화위, 2040년 원전 비중 30~50% 권고…사실상 원전 확대에 무게 - 경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10VV9BUEU4Z0EySUg4MzFjbHVMdm1oNldPWDR6UGl6VUFzMXM2SkM1eGd1Ymx0NHZzMXJYa28wLXZNdnhSVU5pQWhRb2hZLW1fREZBTEVKQ2hqQdIBX0FVX3lxTFBscU5JMlFEbWN5YnluRGRjLXI3WThvQ2M3cVBIWk9SV3ozcmZpb3A5blpfX1d3eDZLdjRoNFBoNnVNVHZPbVdfZUVWa3dFU0dMdEppaWRuc21hUHgyVlFV?oc=5",
+          "published_at": "2026-12-17 02:11"
         }
       ]
     }
   ],
   "market_summary": {
     "us_status": "나스닥(+1.47%)·S&P 500(+1.17%) 상승 랠리 속 테크 빅테크 중심 선별 수급",
-    "kr_status": "코스닥(+1.42%)·코스피(+2.31%) 반등 흐름 속 실적 호전주 선별 접근"
+    "kr_status": "코스닥(+1.89%)·코스피(+2.54%) 반등 흐름 속 실적 호전주 선별 접근"
   },
   "trending_tickers": [
     {
@@ -755,9 +750,9 @@
       "symbol": "000660",
       "name": "SK하이닉스",
       "market": "KRX",
-      "change_rate": "+4.00%",
+      "change_rate": "+5.87%",
       "why_trending": "HBM 수요 견인으로 분기 실적 서프라이즈 및 최고 수익성",
-      "current_price": "1,223,000"
+      "current_price": "1,245,000"
     },
     {
       "symbol": "NVDA",
@@ -771,9 +766,9 @@
       "symbol": "267260",
       "name": "HD현대일렉트릭",
       "market": "KRX",
-      "change_rate": "+3.97%",
+      "change_rate": "+5.86%",
       "why_trending": "북미 초고압 변압기 수주 지속 및 전력 슈퍼사이클 모멘텀",
-      "current_price": "550,000"
+      "current_price": "560,000"
     },
     {
       "symbol": "PLTR",
@@ -787,9 +782,9 @@
       "symbol": "042700",
       "name": "한미반도체",
       "market": "KRX",
-      "change_rate": "+4.38%",
+      "change_rate": "+5.37%",
       "why_trending": "HBM용 듀얼 TC 본더 장비 글로벌 출하 증가 및 독점적 해자",
-      "current_price": "178,800"
+      "current_price": "180,500"
     }
   ]
 }
