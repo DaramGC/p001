@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:30:35.511390+00:00",
+  "updated_at": "2026-12-19T12:36:45.931746+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -47,7 +47,7 @@
       "name": "변동성(VIX)",
       "display": "VIX",
       "price": "17.39",
-      "change": "-14.08%",
+      "change": "-14.71%",
       "is_up": false
     },
     {
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-19 05:30",
+      "detected_at": "2026-12-19 12:36",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,9 @@
       ],
       "sources": [
         {
-          "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5",
-          "published_at": "2026-12-19 03:39"
-        },
-        {
-          "title": "트럼프 \"러트닉·베선트, 엔비디아 칩 대중 수출 규제 이견 해소\" - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OX1EtUWREcHEzLUJBRUNxNEtuZ1EzYjR5VWtfUUtpVVFraU1ubVZXYS1QREpVOEVzWXhCeE1samI4VzFMOVBoekxSY0ZrS1o2bDBhQU52MmVqTDllRTFqNDh3VWRENXp60gFuQVVfeXFMTnpqOHFYZWFPSE9nd0t6Ui12Y01KZUFaUFFOektpVFZQTEx6QnBhcTVvOG12eGRRckFHXzFrS3hEbTlsbTRkVXJRaHJWNnFQNDVWVG0zNjhJbk1zT1Q5VmZMZ3pSU0pVV3hTd1lKM2c?oc=5",
-          "published_at": "2026-12-19 02:08"
+          "title": "베선트, 러트닉 '엔비디아 책임 전가'에 격분...재무·상무 '네 탓 공방' - YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DQjNzVDkxcVVpZjBvRFo3bDAtSHd0Z3BPVG5SQXNUOWtmOUJaWmplYkxLc25CVF92MFQxMWhqOExVcW5ZaUVWX19VZThCX1A2a2RWbTNYcThUMy1PZFE?oc=5",
+          "published_at": "2026-12-19 08:05"
         }
       ]
     },
@@ -592,7 +587,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-19 05:30",
+      "detected_at": "2026-12-19 12:36",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -628,9 +623,9 @@
           "published_at": "2026-12-18 23:32"
         },
         {
-          "title": "[속보]일본은행 금리 0.25%p 인상…연 1.5% - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VUUlnRDRsdXllTDMyTzVBUllwQlVBa0dnSkxqdUZtSWhYSmNkc19nZGU5RldaNXlkT3RsbGl0MVBndzlwZVJFYTM5MF9OU253M1lRRldzdEIwMEJSeTNEamZBeGtYLTky0gFuQVVfeXFMTk4teHZHVThKVnhlQlQyVHljbndha3ZEODRLOWJlT2ZqQWNTWEdXLXZzTnFVQUQ0WTc0Z2RGR0NOU3p6cy0wX3FNc1NfM29Dd0l6aFJNcmh6M2J5LTUzaFVobmJ4dUI0aER1OGU3dlE?oc=5",
-          "published_at": "2026-12-18 02:56"
+          "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczR0UXd1T1Uwa2ttRVFobzJLVVh0V2d3cXNxT0cyMEFCWlZ6alVyNUQwTUJIU3hkY1M1Sk9SVFMtcHZ2dnk4WnY5RTlhQVRXb0FSbUd0d2hYc1Z2Ui01NFdEUjVKbXQ0SENiT1RRMFcwR0RKREFTODZYUEtuajVwZnV3?oc=5",
+          "published_at": "2026-12-18 09:19"
         }
       ]
     },
@@ -640,7 +635,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-19 05:30",
+      "detected_at": "2026-12-19 12:36",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,14 +666,9 @@
       ],
       "sources": [
         {
-          "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tZndKSHdiTUFROERwdFRpbFl6V0E1NWlWb0xrN0VkeGhfN1JOTkZIN2RkeERDNUtPVUJVZ0xlSEdKQ01qVmQwRDZRT21qTG1XZFFweXlrVnp0NVRqeDU0NXdmMUtDQQ?oc=5",
-          "published_at": "2026-12-18 12:36"
-        },
-        {
-          "title": "[美증시 특징주] 사이버보안주 동반 급등…美금융권 AI 해킹 공포 확산 - 미디어펜",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kUUFXTWN5VVM5R3p4Qms0SjFNX255TDJ6SC1GZE41VHFZOGFVSFNRTzF5Z3NST1JacW1ZUWd2SERnaVd1Y3VLeGdSdFBDZEhycFhqedIBWEFVX3lxTFBXeHcyMjJPWXpobHA1VXNoQ2lCbmtNdDNLSmdzeHdPdWpQQ3A2bHV3S0V1Y29Ra3lXNkt2MF9lSDZIU0lWN3Y3S0FVVE1hTWhqVGZPQlVHbWc?oc=5",
-          "published_at": "2026-12-18 20:59"
+          "title": "밸류업 지수 리밸런싱 앞두고 금융·자동차 저PBR주 매수세 집중",
+          "url": "https://news.google.com",
+          "published_at": "2026-12-19 12:36"
         }
       ]
     },
@@ -688,7 +678,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-19 05:30",
+      "detected_at": "2026-12-19 12:36",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,14 +716,14 @@
       ],
       "sources": [
         {
-          "title": "[美증시 특징주] 원전업체 콘스텔레이션 5일째 급등…AI전력 수혜주로 부각 - 미디어펜",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrZVFXcW9xT3JKT0U0cUtZOXZCc0RkcGxNOFpQcEwxZUNkQmpSa2F4YzVMQjFzbldsUzdXQzZyZjJTX2FxWXBkZE13U2ZCS1pobVB2NNIBWEFVX3lxTE1ma1BTOTMzVXNnR0FXYkdIRWRfa2t6bFRlbFJJVkJZNFBEZ3dtQzB3dVJOOEhTV0x5WV9FRUFHZnp1QzFHRmp2cFFPdEltYnVlekNOYzlVR1E?oc=5",
-          "published_at": "2026-12-18 23:08"
+          "title": "삼성물산, 싱가포르에서 1GW급 가스복합화력발전소 수주 - 에너지신문",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3eno5VE9RcXo5QkNkUkRiMmN0OVJRTGVoa3hxTm5pTUF4czl1NFNKZjlyQ08tSjZIWGE2Tk1WazBOaU12ZU0tYUloMHpYVlkyRXZmTWplWGhWYjFTc0tNaXF4MXh5Qll0a0lsODVTWF9DZw?oc=5",
+          "published_at": "2026-12-19 12:04"
         },
         {
-          "title": "[GAM]반토막 난 버티브 '과매도' ① 전력·냉각 인프라 표준...수주잔고 두배 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWxQTjhZREQ2RDBaOFpaUTBZUXJ4MVd3RDV3TXRjN2hQZGJqRVBSRFZWZUNNQmlTNXczRlNCd0N3Tnp0VjhzbmswbHN6LWhibFhDaUZaNDRRTndM?oc=5",
-          "published_at": "2026-12-18 23:00"
+          "title": "[적중! 대박 예감] '해외 원전 추가 수주 기대주' 월요일에 선택할 이 종목은? - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY2c4ZzllZlBMdUIwX09mZVFqOU9PbE5HRnJoUzF5MTdfcEh6dlgyMjNDZmE4VVNIcHVJX25xVTdqTlF0dWYwblFkQWJYOGxqWE52aTU4TzlnQ29jbW15bXhTVVFpVEJR0gFuQVVfeXFMTUh2VmI4bWJxeURMdFRQS2FMN0czd294ZkR0am9jMHJlUm1CVHBmT090OWVzOXdweHdFYy1NTEFqRFVXRUlaa19YYUVKVEFoQW9xeEc3YXU3ZEp4NDYwT1J1Z0xrZ2RqWXAyQUItb2c?oc=5",
+          "published_at": "2026-12-19 06:36"
         }
       ]
     }
