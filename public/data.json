@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:15:03.105113+00:00",
+  "updated_at": "2026-12-19T05:30:35.511390+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -32,8 +32,8 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,343.01",
-      "change": "+0.23%",
+      "price": "1,347.00",
+      "change": "+0.53%",
       "is_up": true
     },
     {
@@ -47,14 +47,14 @@
       "name": "변동성(VIX)",
       "display": "VIX",
       "price": "17.39",
-      "change": "-14.71%",
+      "change": "-14.08%",
       "is_up": false
     },
     {
       "name": "WTI 유가",
       "display": "WTI Oil",
-      "price": "$81.05",
-      "change": "+0.60%",
+      "price": "$81.25",
+      "change": "+0.84%",
       "is_up": true
     }
   ],
@@ -62,7 +62,7 @@
     {
       "id": "cal-01",
       "date": "2026-10-10",
-      "d_day": "D+69",
+      "d_day": "D+70",
       "country": "US",
       "event_name": "미국 9월 소비자물가지수 (CPI) 발표",
       "importance": "HIGH",
@@ -72,7 +72,7 @@
     {
       "id": "cal-02",
       "date": "2026-10-11",
-      "d_day": "D+68",
+      "d_day": "D+69",
       "country": "KR",
       "event_name": "한국은행 금융통화위원회 기준금리 결정",
       "importance": "HIGH",
@@ -82,7 +82,7 @@
     {
       "id": "cal-03",
       "date": "2026-10-16",
-      "d_day": "D+63",
+      "d_day": "D+64",
       "country": "US",
       "event_name": "미국 9월 소매판매 (Retail Sales)",
       "importance": "MEDIUM",
@@ -92,7 +92,7 @@
     {
       "id": "cal-04",
       "date": "2026-11-04",
-      "d_day": "D+44",
+      "d_day": "D+45",
       "country": "US",
       "event_name": "미국 연준 FOMC 정례회의 기준금리 결정",
       "importance": "HIGH",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-18 22:15",
+      "detected_at": "2026-12-19 05:30",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑ - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vb0l6YTBZcFRKMU9rZXE2QzlETEttZGpqSThYUHBkZU82bTdkTlNjQWRpZG0zc01GQUNpSmRYXzcwbWVTZUdTV1VsTWtENi00OTNYcG9UVk1ZQmw4ZkhfLXRwc1NIajBReVpWc0pqaV8?oc=5",
-          "published_at": "2026-12-18 21:23"
+          "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5",
+          "published_at": "2026-12-19 03:39"
         },
         {
-          "title": "[美특징주]퀄컴, 반도체株 투자심리 위축 속 글로벌 인력 감축 발표…주가 약세 - 이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUWVOd0xSYkllWmlvc1FRdG1CRjZBZ3c1ZkVhSlduMTdaUkxJUnllNktOT0NUYkRtNHRWSk5ZT1Nhd255VGluTWF4ZTdMU2Nsbm9yN0RQR0lUYXlaaHk2N0dGTC14VmViWDdBMmFUbXNxenpTLVMyLVk5YXRrVHFjVQ?oc=5",
-          "published_at": "2026-12-18 16:48"
+          "title": "트럼프 \"러트닉·베선트, 엔비디아 칩 대중 수출 규제 이견 해소\" - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OX1EtUWREcHEzLUJBRUNxNEtuZ1EzYjR5VWtfUUtpVVFraU1ubVZXYS1QREpVOEVzWXhCeE1samI4VzFMOVBoekxSY0ZrS1o2bDBhQU52MmVqTDllRTFqNDh3VWRENXp60gFuQVVfeXFMTnpqOHFYZWFPSE9nd0t6Ui12Y01KZUFaUFFOektpVFZQTEx6QnBhcTVvOG12eGRRckFHXzFrS3hEbTlsbTRkVXJRaHJWNnFQNDVWVG0zNjhJbk1zT1Q5VmZMZ3pSU0pVV3hTd1lKM2c?oc=5",
+          "published_at": "2026-12-19 02:08"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-18 22:15",
+      "detected_at": "2026-12-19 05:30",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "\"AI구독료·마라탕 넣고 전월세 가중치 올리고\"…물가지수 대개편 - KBC광주방송",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MOHktSDRXZUxLQlp5dGs0UkhzWlloZVFKNzgxSG1uVDA4ajFCMzYyenh0cHJKaUpBMVp6T2VjTjZEOHBISVJwaDhHcE1vNkk0UXc4aEpSNzFuME5SWXpzWQ?oc=5",
-          "published_at": "2026-12-18 08:32"
+          "title": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓ - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZ19ETGJoNkpzR05DWFhpeXl2Slp4YjNTMTBGRFN6V3ZjSTFpWFpjOHVQUTlMemYwdjJUR3Fjc1hOMmtzZndpU0ZHbmlVZXNQckdhUko2bmgxblV3cmpIcTZZeFo0TkVXUkxwV2VlVkc?oc=5",
+          "published_at": "2026-12-18 23:32"
         },
         {
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-          "published_at": "2026-12-18 17:11"
+          "title": "[속보]일본은행 금리 0.25%p 인상…연 1.5% - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VUUlnRDRsdXllTDMyTzVBUllwQlVBa0dnSkxqdUZtSWhYSmNkc19nZGU5RldaNXlkT3RsbGl0MVBndzlwZVJFYTM5MF9OU253M1lRRldzdEIwMEJSeTNEamZBeGtYLTky0gFuQVVfeXFMTk4teHZHVThKVnhlQlQyVHljbndha3ZEODRLOWJlT2ZqQWNTWEdXLXZzTnFVQUQ0WTc0Z2RGR0NOU3p6cy0wX3FNc1NfM29Dd0l6aFJNcmh6M2J5LTUzaFVobmJ4dUI0aER1OGU3dlE?oc=5",
+          "published_at": "2026-12-18 02:56"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-18 22:15",
+      "detected_at": "2026-12-19 05:30",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,14 +671,14 @@
       ],
       "sources": [
         {
-          "title": "현대차그룹, 새만금 AI 데이터센터에 10조 원 투자‥내년 3월 착공 - MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpQUk2VmhGVkZzYkduR2xQNVVvYThRTVE5dDlVZU5TZnQxZloxOUh3OExBWmtiX0tweWRtSzNzWUV4UWNZN3dzalNEb1ZVcHZocTczYmJTa09pVUtfSE44bXdLVE4xR2ttZWlvcEk1Z05xRFdhUkHSAXZBVV95cUxQQ1B2M1o2cUYya2xOdzBfUEN5SWJkVVNMZDl0NWtkUnlsZVRWVFV6elBXR25vN3FIYWsxd1gzS0NQTXY1dXNvWHVCcUpwMlVSSzZubFZfZHFSRW4wZHAxRndySVVaMXdZcTJSRHBNemRxRGFhOG93?oc=5",
-          "published_at": "2026-12-18 05:01"
+          "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대” - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tZndKSHdiTUFROERwdFRpbFl6V0E1NWlWb0xrN0VkeGhfN1JOTkZIN2RkeERDNUtPVUJVZ0xlSEdKQ01qVmQwRDZRT21qTG1XZFFweXlrVnp0NVRqeDU0NXdmMUtDQQ?oc=5",
+          "published_at": "2026-12-18 12:36"
         },
         {
-          "title": "[ET특징주]한샘, 300억 자사주 취득 결정에 상승세 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BVEZ6a3JMV1JGbnNvSEM4UERFbHp2Z0U3VnRWV1hKcDFzZVRWRlpLTlZOTk1vaTROalR2dnNJMEFFb0EtanY3bGRkT2FvQQ?oc=5",
-          "published_at": "2026-12-18 06:23"
+          "title": "[美증시 특징주] 사이버보안주 동반 급등…美금융권 AI 해킹 공포 확산 - 미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kUUFXTWN5VVM5R3p4Qms0SjFNX255TDJ6SC1GZE41VHFZOGFVSFNRTzF5Z3NST1JacW1ZUWd2SERnaVd1Y3VLeGdSdFBDZEhycFhqedIBWEFVX3lxTFBXeHcyMjJPWXpobHA1VXNoQ2lCbmtNdDNLSmdzeHdPdWpQQ3A2bHV3S0V1Y29Ra3lXNkt2MF9lSDZIU0lWN3Y3S0FVVE1hTWhqVGZPQlVHbWc?oc=5",
+          "published_at": "2026-12-18 20:59"
         }
       ]
     },
@@ -688,7 +688,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-18 22:15",
+      "detected_at": "2026-12-19 05:30",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,9 +726,14 @@
       ],
       "sources": [
         {
-          "title": "[현장에서] 원전 0기부터 13기까지? 공론화는 답을 냈나 - KB Think",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pVEJlUXF4OVZYSFU2YldodDRmOXAxVVZJS0t6dUVOX0IzNWJBTm5VMGpnTnZvTUJRTlhPMWZkME00SF82V29Ia2dyMEdBTXVHeDczVmJVempVRVhmU0hwd0dUZ3NpbEx4ZHp0enl5bGMyUQ?oc=5",
-          "published_at": "2026-12-18 01:21"
+          "title": "[美증시 특징주] 원전업체 콘스텔레이션 5일째 급등…AI전력 수혜주로 부각 - 미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrZVFXcW9xT3JKT0U0cUtZOXZCc0RkcGxNOFpQcEwxZUNkQmpSa2F4YzVMQjFzbldsUzdXQzZyZjJTX2FxWXBkZE13U2ZCS1pobVB2NNIBWEFVX3lxTE1ma1BTOTMzVXNnR0FXYkdIRWRfa2t6bFRlbFJJVkJZNFBEZ3dtQzB3dVJOOEhTV0x5WV9FRUFHZnp1QzFHRmp2cFFPdEltYnVlekNOYzlVR1E?oc=5",
+          "published_at": "2026-12-18 23:08"
+        },
+        {
+          "title": "[GAM]반토막 난 버티브 '과매도' ① 전력·냉각 인프라 표준...수주잔고 두배 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtVWxQTjhZREQ2RDBaOFpaUTBZUXJ4MVd3RDV3TXRjN2hQZGJqRVBSRFZWZUNNQmlTNXczRlNCd0N3Tnp0VjhzbmswbHN6LWhibFhDaUZaNDRRTndM?oc=5",
+          "published_at": "2026-12-18 23:00"
         }
       ]
     }
