@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:25:16.713073+00:00",
+  "updated_at": "2026-12-20T12:42:34.484547+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-20 05:25",
+      "detected_at": "2026-12-20 12:42",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "\"엔비디아 이사회, 젠슨 황 사임 직후 트럼프 행정부와 접촉\" - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa2twdF9qaFBSYVFZUlRmZXhJc1FsYnFPZWREa013dHBpQXF4VTItOGZKZ0ZaQlpMRmlNb2c4c19RRjJDcGloc0poRS0wWkF5dDFZTFNR?oc=5",
-          "published_at": "2026-12-20 00:30"
+          "title": "“반도체 잘 팔아 죄송합니다?”···대미투자 집행에도 무역수지 압박나선 미국 - 경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOFRiWDF1UDZIbEwzTzZBSFRocnR3ZVZvTTFNQlhSRDJkZlY2OEpxODJ1Um5XSm5hb2J3WmtUc2hvWTk0ZnZYeTNKSnk5V2RYOGRxRDhxWElDZ9IBX0FVX3lxTFBtc1FpcGI1VGdmRjUtYVVVOWQ2T3JONWdvbzA4ME5jc1pma1hpUXlaUkhadlJyMkphY19QNEZ0ZXZUdG1lRENaTGNBb1ZnbnVYNzVpZ1BDUFJaSzdWWjZJ?oc=5",
+          "published_at": "2026-12-20 08:14"
         },
         {
-          "title": "\"베선트, 러트닉 '엔비디아 책임 떠넘기기' 격분\"-CNN - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVX2xjdmVLSFVXQW1vSmJrYmNZNXV1cHQ5Q0RFQVQxZ0JWWWRTZmtmNkVOQm5oNzlqVEc5Y0pXQnlZcllqbWVzR0VZa3NDSUxPdm1IWV9MWjZXeHp5WENjTFBRMnl2dFA10gFuQVVfeXFMTzdmS2hQUlVaTjZwM3JwNnZTZFE4ZVU4c1FKclJtbnJqSEhlcnlWUlhicDdfLUdINDFLd2hXU21NcjgxeDZFQl9xeXFQMHVneWd3N2xSaDVuVEFHVnhucE5yaFFPU3JaMVZCVG1HSUE?oc=5",
-          "published_at": "2026-12-20 02:10"
+          "title": "엔비디아 이사회 \"젠슨 황 복귀는 어쩔 수 없는 선택\" - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90QUNYcVRwUmUxRFFydFVUbjVJd1BUQmpGeWlneWdTMC1LcmY1MWI3V2hxOFhvWGxvaXFrbUV4bWhVVkhkaGJMOWRQSW1HQWNCNTFwNA?oc=5",
+          "published_at": "2026-12-20 02:57"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-20 05:25",
+      "detected_at": "2026-12-20 12:42",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-          "published_at": "2026-12-18 17:11"
+          "title": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계 - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42UGdFR05mS0JLREg4TjVCTjVJVkM5ajVRZG55LXhKSHBvdl9vSm9vSkQwUXBnZS1uVUdOVi1ia1B6cFBtaGhiZDlId1Y5UGE5Mjh5RXcxc3k5VVUxdDlYRndBRnNpSU1TM19ScjN1ckQ?oc=5",
+          "published_at": "2026-12-20 07:51"
         },
         {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "published_at": "2026-12-18 19:54"
+          "title": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’ - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ea0FWUllobE9fQ2laWFZBcnVYanY0SkEzVmtBeDgyUXQzQ0VxZS1aRzJBQ2RSalpwRkJMcGd3TDVzVGcwRU5SX0hfQmVsTzlFUWpZcC1qckw?oc=5",
+          "published_at": "2026-12-20 08:43"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-20 05:25",
+      "detected_at": "2026-12-20 12:42",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,14 +671,9 @@
       ],
       "sources": [
         {
-          "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rclZUSjUzblFKclhsZFRSYmY5QlFoZl9Cbm5qUVZ5NjFuM1NzUWtrTmtTaG9neWxkalN4VXZRRUFTSm94WXRIWGgwai1FNk5YV0VFM0tDNS0xc2vSAWBBVV95cUxPZEFMRS1Wa21id2tqVHNMSm1sc1JZS3VpbTdtU3R5c0JQOWZ4VXpvcFdyM3JWV1JuSmdqa1lxY1h0NzhnY0xHVXBraVJhSU9SeTZKaGVnNVFhanV3aHBPWVU?oc=5",
-          "published_at": "2026-12-20 00:00"
-        },
-        {
-          "title": "[ET특징주] 한진, 200억원 규모 자사주 소각 결정… 주가 11% - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNa2tfWTlKblBqdkFZNnpmRVFoOGZObDJlbFVzdGR3akg5dkVPZzhqcVlEcHZObmNCY2JzeDFxU29FQmZMcGYzeGZhNExwS0t3b0M2bUJrTHhYYkRxRlZCbk9XSTJPSDdNTHoxMEc2NFdZODdaeko4S1V6dVFodndJb3R4QlkxUkxfbGV4aVBNRDNwWXZqcUJqTk8yZWJvU245ak1qYUZ5WjRTTjRyc1FUdVhvWFZ4M2hLMWh5ZUlzOHZObTZoTldIbU9XcVNLUGdHcmlTUzdnX1NMMWdxeGtXTDFYZnBFQjd3RDE2WDZDcGFIdVdTaXUwNnp0MGpEYkh6bVZHVWlfTlVHcTkxSE9oNWY0cGU3emFkRXc1M1BPcE5vNGJaVnZmSWdJb1BCZV9xSVNxdmxBQm1MRTljVWppeENmWVg4RjlLZjVBR0ZjOXp3M2NkalhQU0d6NXZQZnhJdVZ4d1J6ZVR0bHdHekF5Sy1EUC1lUENQbU5rdjBmdWQ0WkoyZGlBTWFkOGdaTkJRU0l6Sk0ySk12YUQxajhwWFozcG53blpCNVhOMUc0aTBzZndjazViMWllMlNjNkhpQXVfZUFDM3FCSWR1WGhHZi1TSHNZaUNsTWtFM21tWXUwTWdOMG0tMy1YY1pkMlltWm9sb3JWNVpfb0xMSDFFNF9JekpuZl9XTjg1NEIxTmlQTU45NjFwV1NkOEVGcDBteE9UbHpNdjc1Qjc2T3o5TXEwYjduZmlrUW00SFNTRVN0TG9Wc1N6Yl96ZS1uVjFSYlF6aVh3bVc4MmZGNC05alowaElmOEpzMU1JZGRnWEJKOFZIcWgzMmotbHM1em5XWWxheEVvR3Y2RHhYVExHNGV2bDF4dHFLX21CLXF1ajlxT2djMnlmX0xyTjRTRDN0MkEtMTJIRnotQ3RmSTQ2SGFvM1Fla0h3VW1KWXV6c3JiR1Q1ZWRDUEF6aWxrUVcyc1E1bWZEV3FwNDZQVjZ1YndFZGNaUWpVb3Y3bHJnYS16aFNCVUk4?oc=5",
-          "published_at": "2026-12-19 11:13"
+          "title": "밸류업 지수 리밸런싱 앞두고 금융·자동차 저PBR주 매수세 집중",
+          "url": "https://news.google.com",
+          "published_at": "2026-12-20 12:42"
         }
       ]
     },
@@ -688,7 +683,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-20 05:25",
+      "detected_at": "2026-12-20 12:42",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,9 +721,9 @@
       ],
       "sources": [
         {
-          "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbmFRWVRJTHV5X2FVOXhJeTlYbTMydF9nbXZvbjZIMWtpYWFZOGg5MjZueV9ZWmtYRG5KLVphSFpseHBBMUR2SFNZNlIwaDhnbnp5Yk9JREI0ZEnSAWBBVV95cUxPYnN4dk5RUzROdXF1ZmtxYkx2T0IwNjlSQTBTMWY1aXNyZkc5cDBWQXB0ckxnWTdBSEExX2x1bWRwUUpGUlB4dVhWZy0zOC1ENzJmdE42NzBOQ2RzMi1HRF8?oc=5",
-          "published_at": "2026-12-20 00:00"
+          "title": "[특징주] 비나텍(126340), AI 전력 수요 훈풍…공급망 재편 수혜 기대 - 인천일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95ZlhDMnNMUDNIRmowN2JCNklOa2V0SVNINTg0QV9NWUlkWS1pa0ZIeTQ2NzBwM3JVQmtMRDNFY2VtTmdNd3pLRnJqYXRSV3hMbDMtd2t4RnpMWTlDTElvUk5DRXZJU2hYRGhiS3cwdjA?oc=5",
+          "published_at": "2026-12-20 07:08"
         },
         {
           "title": "[ET특징주] 대우건설·두산에너빌리티, 체코 원전사업 결렬에 동반 하락 - 전자신문",
