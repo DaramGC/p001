@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:32:16.985626+00:00",
+  "updated_at": "2026-12-20T05:25:16.713073+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -53,8 +53,8 @@
     {
       "name": "WTI 유가",
       "display": "WTI Oil",
-      "price": "$81.25",
-      "change": "+0.84%",
+      "price": "$80.69",
+      "change": "+0.15%",
       "is_up": true
     }
   ],
@@ -62,7 +62,7 @@
     {
       "id": "cal-01",
       "date": "2026-10-10",
-      "d_day": "D+70",
+      "d_day": "D+71",
       "country": "US",
       "event_name": "미국 9월 소비자물가지수 (CPI) 발표",
       "importance": "HIGH",
@@ -72,7 +72,7 @@
     {
       "id": "cal-02",
       "date": "2026-10-11",
-      "d_day": "D+69",
+      "d_day": "D+70",
       "country": "KR",
       "event_name": "한국은행 금융통화위원회 기준금리 결정",
       "importance": "HIGH",
@@ -82,7 +82,7 @@
     {
       "id": "cal-03",
       "date": "2026-10-16",
-      "d_day": "D+64",
+      "d_day": "D+65",
       "country": "US",
       "event_name": "미국 9월 소매판매 (Retail Sales)",
       "importance": "MEDIUM",
@@ -92,7 +92,7 @@
     {
       "id": "cal-04",
       "date": "2026-11-04",
-      "d_day": "D+45",
+      "d_day": "D+46",
       "country": "US",
       "event_name": "미국 연준 FOMC 정례회의 기준금리 결정",
       "importance": "HIGH",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-19 21:32",
+      "detected_at": "2026-12-20 05:25",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "엔비디아 사태에 트럼프 경제팀 내홍…\"러트닉 책임 전가에 베선트 격분\" - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BWnBJOW8wdEhsWjFHOFBnVndzOEFkSmxyZHUwbHpzeUVPX2Q2TVl3RV9kelRoLUNtUUF6b2k3a2hUWkUtbVd1aVVMM0R4VUJIZ1hDOTJMNUg?oc=5",
-          "published_at": "2026-12-19 15:39"
+          "title": "\"엔비디아 이사회, 젠슨 황 사임 직후 트럼프 행정부와 접촉\" - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa2twdF9qaFBSYVFZUlRmZXhJc1FsYnFPZWREa013dHBpQXF4VTItOGZKZ0ZaQlpMRmlNb2c4c19RRjJDcGloc0poRS0wWkF5dDFZTFNR?oc=5",
+          "published_at": "2026-12-20 00:30"
         },
         {
-          "title": "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다” - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hV0RXYkFmWEhxMFZlVWphQWU2MnZwUU5yZDhLMXFGb3lUa1hLY1l1b2ktdW42WVFrTVktSnB6bDZzNmppR3RlU2ZKZDhwZw?oc=5",
-          "published_at": "2026-12-19 08:40"
+          "title": "\"베선트, 러트닉 '엔비디아 책임 떠넘기기' 격분\"-CNN - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVX2xjdmVLSFVXQW1vSmJrYmNZNXV1cHQ5Q0RFQVQxZ0JWWWRTZmtmNkVOQm5oNzlqVEc5Y0pXQnlZcllqbWVzR0VZa3NDSUxPdm1IWV9MWjZXeHp5WENjTFBRMnl2dFA10gFuQVVfeXFMTzdmS2hQUlVaTjZwM3JwNnZTZFE4ZVU4c1FKclJtbnJqSEhlcnlWUlhicDdfLUdINDFLd2hXU21NcjgxeDZFQl9xeXFQMHVneWd3N2xSaDVuVEFHVnhucE5yaFFPU3JaMVZCVG1HSUE?oc=5",
+          "published_at": "2026-12-20 02:10"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-19 21:32",
+      "detected_at": "2026-12-20 05:25",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "[주간증시전망] 외국인 7.9조 매도에도 5000선 지킨 코스피…美 PCE 물가·의회 휴회 주목 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zS0VSTUhxaDllaDZHVU1xM3NlUDdLckNwc0VIVnpMOGVvbGZHTENLQVlkSXZwNEVneDJNbFVwTHpGWUo4NUx1UXJRMGRWRDdsZGFuaw?oc=5",
-          "published_at": "2026-12-18 21:00"
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+          "published_at": "2026-12-18 17:11"
         },
         {
-          "title": "[도쿄환시] 달러-엔 하락…BOJ 금리 인상에 엔화 강세 - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMmoxRkNNLVk4V0NZa25STUc2QXVfY3VHQjRaOHJfRXM0QUM1WVlvbGcyNWQ0TWdFN2pjaW5US3FuRE1PZzlvdUliZjdpSFlhU3ZNc2g0b0FWSkt6N0UwbVM0d1lnQW5TMzcwQWFGNm4?oc=5",
-          "published_at": "2026-12-18 07:59"
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "published_at": "2026-12-18 19:54"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-19 21:32",
+      "detected_at": "2026-12-20 05:25",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,14 +671,14 @@
       ],
       "sources": [
         {
-          "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑ - 조세금융신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vVkVmVFhNNlZvVkl0X0VVSkJSdG1LT0RLbTNYNjVNajUzcVVHUmo0ZnpOTGlfTmpDblVzRDhpYmxwV0JONElkV29XY1F5X2pDWlVrUzhYM1QxNmhvc0lPYU9VVQ?oc=5",
-          "published_at": "2026-12-19 17:55"
+          "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rclZUSjUzblFKclhsZFRSYmY5QlFoZl9Cbm5qUVZ5NjFuM1NzUWtrTmtTaG9neWxkalN4VXZRRUFTSm94WXRIWGgwai1FNk5YV0VFM0tDNS0xc2vSAWBBVV95cUxPZEFMRS1Wa21id2tqVHNMSm1sc1JZS3VpbTdtU3R5c0JQOWZ4VXpvcFdyM3JWV1JuSmdqa1lxY1h0NzhnY0xHVXBraVJhSU9SeTZKaGVnNVFhanV3aHBPWVU?oc=5",
+          "published_at": "2026-12-20 00:00"
         },
         {
-          "title": "현대차그룹, 새만금 AI 데이터센터에 10조 원 투자‥내년 3월 착공 - MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpQUk2VmhGVkZzYkduR2xQNVVvYThRTVE5dDlVZU5TZnQxZloxOUh3OExBWmtiX0tweWRtSzNzWUV4UWNZN3dzalNEb1ZVcHZocTczYmJTa09pVUtfSE44bXdLVE4xR2ttZWlvcEk1Z05xRFdhUkHSAXZBVV95cUxQQ1B2M1o2cUYya2xOdzBfUEN5SWJkVVNMZDl0NWtkUnlsZVRWVFV6elBXR25vN3FIYWsxd1gzS0NQTXY1dXNvWHVCcUpwMlVSSzZubFZfZHFSRW4wZHAxRndySVVaMXdZcTJSRHBNemRxRGFhOG93?oc=5",
-          "published_at": "2026-12-18 05:01"
+          "title": "[ET특징주] 한진, 200억원 규모 자사주 소각 결정… 주가 11% - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNa2tfWTlKblBqdkFZNnpmRVFoOGZObDJlbFVzdGR3akg5dkVPZzhqcVlEcHZObmNCY2JzeDFxU29FQmZMcGYzeGZhNExwS0t3b0M2bUJrTHhYYkRxRlZCbk9XSTJPSDdNTHoxMEc2NFdZODdaeko4S1V6dVFodndJb3R4QlkxUkxfbGV4aVBNRDNwWXZqcUJqTk8yZWJvU245ak1qYUZ5WjRTTjRyc1FUdVhvWFZ4M2hLMWh5ZUlzOHZObTZoTldIbU9XcVNLUGdHcmlTUzdnX1NMMWdxeGtXTDFYZnBFQjd3RDE2WDZDcGFIdVdTaXUwNnp0MGpEYkh6bVZHVWlfTlVHcTkxSE9oNWY0cGU3emFkRXc1M1BPcE5vNGJaVnZmSWdJb1BCZV9xSVNxdmxBQm1MRTljVWppeENmWVg4RjlLZjVBR0ZjOXp3M2NkalhQU0d6NXZQZnhJdVZ4d1J6ZVR0bHdHekF5Sy1EUC1lUENQbU5rdjBmdWQ0WkoyZGlBTWFkOGdaTkJRU0l6Sk0ySk12YUQxajhwWFozcG53blpCNVhOMUc0aTBzZndjazViMWllMlNjNkhpQXVfZUFDM3FCSWR1WGhHZi1TSHNZaUNsTWtFM21tWXUwTWdOMG0tMy1YY1pkMlltWm9sb3JWNVpfb0xMSDFFNF9JekpuZl9XTjg1NEIxTmlQTU45NjFwV1NkOEVGcDBteE9UbHpNdjc1Qjc2T3o5TXEwYjduZmlrUW00SFNTRVN0TG9Wc1N6Yl96ZS1uVjFSYlF6aVh3bVc4MmZGNC05alowaElmOEpzMU1JZGRnWEJKOFZIcWgzMmotbHM1em5XWWxheEVvR3Y2RHhYVExHNGV2bDF4dHFLX21CLXF1ajlxT2djMnlmX0xyTjRTRDN0MkEtMTJIRnotQ3RmSTQ2SGFvM1Fla0h3VW1KWXV6c3JiR1Q1ZWRDUEF6aWxrUVcyc1E1bWZEV3FwNDZQVjZ1YndFZGNaUWpVb3Y3bHJnYS16aFNCVUk4?oc=5",
+          "published_at": "2026-12-19 11:13"
         }
       ]
     },
@@ -688,7 +688,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-19 21:32",
+      "detected_at": "2026-12-20 05:25",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,14 +726,14 @@
       ],
       "sources": [
         {
-          "title": "원전 폭발 40분 전 구해준 아시아나…HL안양의 작별 인사 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nT3R1V0FOOGRBV0x0RWNDYkp6bkRDRE00M1dZSGtDMnBpTjdwb0RiZ1pZb2xmV0FFZS1aNnhNVGlGVkFZQTB1TEVNaGNuR1RGSl9qN0FpSVV4SWvSAWBBVV95cUxQc0FrckJqaklUZ1hmWjZNVEEzT283RUZVTTEtS0prVW5IbHRNMWk2TU92QkxCWEhCeTN0b1NhZ2R5dGFHVkhCOEJscUI0c3lvNUNTckxFcHRxMEFNOG1VMkQ?oc=5",
-          "published_at": "2026-12-19 07:03"
+          "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbmFRWVRJTHV5X2FVOXhJeTlYbTMydF9nbXZvbjZIMWtpYWFZOGg5MjZueV9ZWmtYRG5KLVphSFpseHBBMUR2SFNZNlIwaDhnbnp5Yk9JREI0ZEnSAWBBVV95cUxPYnN4dk5RUzROdXF1ZmtxYkx2T0IwNjlSQTBTMWY1aXNyZkc5cDBWQXB0ckxnWTdBSEExX2x1bWRwUUpGUlB4dVhWZy0zOC1ENzJmdE42NzBOQ2RzMi1HRF8?oc=5",
+          "published_at": "2026-12-20 00:00"
         },
         {
-          "title": "[美증시 특징주] 원전업체 콘스텔레이션 5일째 급등…AI전력 수혜주로 부각 - 미디어펜",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrZVFXcW9xT3JKT0U0cUtZOXZCc0RkcGxNOFpQcEwxZUNkQmpSa2F4YzVMQjFzbldsUzdXQzZyZjJTX2FxWXBkZE13U2ZCS1pobVB2NNIBWEFVX3lxTE1ma1BTOTMzVXNnR0FXYkdIRWRfa2t6bFRlbFJJVkJZNFBEZ3dtQzB3dVJOOEhTV0x5WV9FRUFHZnp1QzFHRmp2cFFPdEltYnVlekNOYzlVR1E?oc=5",
-          "published_at": "2026-12-18 23:08"
+          "title": "[ET특징주] 대우건설·두산에너빌리티, 체코 원전사업 결렬에 동반 하락 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxNUzIwajh4Slo2bXlhVTBxUU9GRFVZSWtxcVptUnlsT1NZaTNXajRNZkh4cF85dHZ0X09aR19BdmZXSzlpX2R3N292ajQ2Y2Z1ZUQ1SEJDY3ZtZ1VlbFA3Tmc3MExxREZ4Z2xIMG1LQ0pUeEZjd3pDVGtlUVVRYUNVcHlWV3VHMlh5d1RCNGZNbFJILS1nR1V6SGdZVnZuQXhmS2F2WjNUT1N3TGFoOUxfdi0xWTBwcUJGaEJNMjIwNW9HVDF5dVBzV3pFbmtzemh1eElZZUpwWDQyQ2pyS1BrWnM0ZjBWaEdwZDIwUjB5azduVl9feTEzLTJhS25wMU02bzhFRklfd0NWbkozWE14WFlHcnlrd1dFTGtTbFZTSDBhT0Exc3BhcWh3MEhuVlE3UXJERElQSGRtdG0yMnJCZGxwb3pTZjdPNG9jVFF3T2JhYTBHUWx1SDFDYnlwRk5QWGdvdk9zWkN5M0ExbURQQjVJYk9sT2FIZEVkZ3gxbnQyUExLVEFuRGdOaG1zZl9Bc0M2RnJscDYzWFE1cEoyR1hrZ1A0Zy10eHdiQUYtdnA3Sm15eVhsVVR1aDhFcGc1QlJkejNsT3V2Tl9kVldPQmtpN2EzOXg2YjBtMjdnYlgxdEY4VGtjLTkzYjU4TWNPckc3Y2ZKLWlOelkwc1FIMzZwaHVvNmlSUHBhT1o5YXdpUWVjcXVra29Vdm5EajZhcXljMWx4NVJEc1RvYl9QUnBIX2VfTF9Bd0JjQ2JFLTZnaTdsRGVHNFdhdlVDTGVKS2l4YUVEZjdYZDVvblFfNlZKeE9fYkdKVFBnOThwOFlyeHNWWHI0X1dEakFuVXU0NzY0M1kwbzRoSEMwQWVWbWQ3MnlOdmhBS2ZFUEZqZkROR3hfUEd0c2tPeXN1eUt0dnRoRTRIQ213SF9WbFJFZEZTUlZycnl0R1FBbWtYZjNkZDlVQkVSODZ0S3A0TEhKY3NiSS1JRzVETGhtR250SGVvd1NoZnBMRFkwSjJja2RYNUp1U0JKMUl3QnhOcFZlZnpadEdWS0ZTSzhLaXBzLVNqSVJENWtIQUFLRzVIM05CSGMwVUozaFEySXpKNl84OW9jTWpjSURkemRqRkRTR1BNMDRtZw?oc=5",
+          "published_at": "2026-12-19 19:44"
         }
       ]
     }
