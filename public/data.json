@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:42:34.484547+00:00",
+  "updated_at": "2026-12-20T21:49:28.950360+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -32,8 +32,8 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,347.00",
-      "change": "+0.53%",
+      "price": "1,344.36",
+      "change": "+0.33%",
       "is_up": true
     },
     {
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-20 12:42",
+      "detected_at": "2026-12-20 21:49",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "“반도체 잘 팔아 죄송합니다?”···대미투자 집행에도 무역수지 압박나선 미국 - 경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOFRiWDF1UDZIbEwzTzZBSFRocnR3ZVZvTTFNQlhSRDJkZlY2OEpxODJ1Um5XSm5hb2J3WmtUc2hvWTk0ZnZYeTNKSnk5V2RYOGRxRDhxWElDZ9IBX0FVX3lxTFBtc1FpcGI1VGdmRjUtYVVVOWQ2T3JONWdvbzA4ME5jc1pma1hpUXlaUkhadlJyMkphY19QNEZ0ZXZUdG1lRENaTGNBb1ZnbnVYNzVpZ1BDUFJaSzdWWjZJ?oc=5",
-          "published_at": "2026-12-20 08:14"
+          "title": "미 상원서, 중국 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 - MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcWVOWXBTZVFEMFFoNmVIaTRpQjMxREpaWjZaak1Qa21XWGlHTHN3alZxb2dyNGtkcDZnTWpDOXYwSFZ4QnZ3S01wSm9USURUTUs5eDB2OHpINTB4aUw3MldrUXlXNTUwYXJLZFJGNW91TTE1bXfSAXZBVV95cUxPU1NvcGJyR1ZZT3NmT3FBQjV3RTA5QmdPazhNbENpdTBseGduTG1lSlJyWS16Z01fZURZbUNzOEMzSm9OcEN4aTZWam50Y1NldEJPVGI3T3RfMGpzVHpXYWVuelJMLXdKRjVoX2tqNHZsdXFxUHFB?oc=5",
+          "published_at": "2026-12-20 20:43"
         },
         {
-          "title": "엔비디아 이사회 \"젠슨 황 복귀는 어쩔 수 없는 선택\" - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90QUNYcVRwUmUxRFFydFVUbjVJd1BUQmpGeWlneWdTMC1LcmY1MWI3V2hxOFhvWGxvaXFrbUV4bWhVVkhkaGJMOWRQSW1HQWNCNTFwNA?oc=5",
-          "published_at": "2026-12-20 02:57"
+          "title": "美, AI칩 빼돌린 43곳 제재…대만·일본에 한국 기업도 포함 - 마켓인",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhJSFN3a05oaW5va1Q3ZTJMXzBKTDZEdTkwaGFjc3A3TXVMQTdlU1A5dWFGQlFMcGFSU2l4R1VCeWp5YTdNdWFwUTU1SWVQNHkxSktzOEx6YndqakxmcGVkMkRBMVdYRGppb2FLSHNwelU?oc=5",
+          "published_at": "2026-12-20 11:00"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-20 12:42",
+      "detected_at": "2026-12-20 21:49",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계 - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42UGdFR05mS0JLREg4TjVCTjVJVkM5ajVRZG55LXhKSHBvdl9vSm9vSkQwUXBnZS1uVUdOVi1ia1B6cFBtaGhiZDlId1Y5UGE5Mjh5RXcxc3k5VVUxdDlYRndBRnNpSU1TM19ScjN1ckQ?oc=5",
-          "published_at": "2026-12-20 07:51"
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+          "published_at": "2026-12-18 17:11"
         },
         {
-          "title": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’ - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ea0FWUllobE9fQ2laWFZBcnVYanY0SkEzVmtBeDgyUXQzQ0VxZS1aRzJBQ2RSalpwRkJMcGd3TDVzVGcwRU5SX0hfQmVsTzlFUWpZcC1qckw?oc=5",
-          "published_at": "2026-12-20 08:43"
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "published_at": "2026-12-18 19:54"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-20 12:42",
+      "detected_at": "2026-12-20 21:49",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,9 +671,14 @@
       ],
       "sources": [
         {
-          "title": "밸류업 지수 리밸런싱 앞두고 금융·자동차 저PBR주 매수세 집중",
-          "url": "https://news.google.com",
-          "published_at": "2026-12-20 12:42"
+          "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5",
+          "published_at": "2026-12-19 21:31"
+        },
+        {
+          "title": "[ET특징주]한미약품, 283억원 규모 자사주 소각 결정에 상승세 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNWWJONVVmMzlZYzZKYUpSbEt2N3pLRkYtT09NYVp1Q1BhS2dIb3owdUNBMHdsbDEtajl5UjJmcjRRV2p0MWlIWmlqaFdaamFUdlRpQjZ3TTdVSnZrZmJ5eHVNYWZVbm1UcW50enBfZUxTMWwwN1RZSkpTTXZvcjgwSjBhSUF6UjlJU2RzODdXTWtmOExYcGplOHl4UXJWS3NrdGd0RGRkVVBWZmdaN1FQSl9PR0VOajhlTDExR0tYbllwLWRSWVpvejBPcFo4NVZCaVRya2lBU0hsMThVTWxfM0Z2d3dsWkZ2VlZYbjA0c29tV19Pd3ZpU0hlaExjWDdvSDBtZGg1TEozQjB4UU9vX1dmNUtKOV8teV9oT3dscnF1T1RPM2huOXZJNFBxYlZMNHEzeTN1Qm9xaWRtQ2x4TUtheVZwRFctTDBYU3NOSjBqd1FTb1c4X2NOYnlVUW43S092TUdNMXZyQ29nOVRMZEVlRC1UV2JDdFhQVGM0Q3dGN1ByeTc3MGNlYzcxenpTc3ZuaG02QndNZUxJU0lsRVB6cUZudG9LbUFfRUlNdUxwaTNaRXRiVWVSaGhsb0pfLTZvLVp1dW05Q1lDNFNoVHpHaWF4YnZiTE1LT2RBNVc1T3ZkdVR5TUlEamQyMENoeE5RSmFLOV9yWkt4b0dKcU5hU3JUZmhsRXpOMkY5aENSNG9DZ2plYXlJbVFMeUJ3ZXI0emFsOWhYRHpVU2Q0VVVUNWlHRjZhaWo0TnhOTkJJQVNQZU8tMXpFUmViRFk0V1BlQ2RXU2RpTHoyQjhTMWI2djlRTDBtR3BSVkQ3Vl95NkxySzljb3RaZmJIS2hjemRrR1lJMndoVksyMlN2aXZsT2ZaUmlmSzduZmFueXY5ZnVWYnRBYTZWVmxDU0lSWEZFYUxlX21ZNUxqXzNOZFpnQmhlSDNPdEZpd3pHZnFOX1NrVnNSdkJCU3BxMjBYdHozMnplV2hFUEp0b0Z0elk0N294TGE3UjlTanhNRURMa0p1YUkw?oc=5",
+          "published_at": "2026-12-20 05:00"
         }
       ]
     },
@@ -683,7 +688,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-20 12:42",
+      "detected_at": "2026-12-20 21:49",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,14 +726,14 @@
       ],
       "sources": [
         {
+          "title": "한수원, 해킹으로 직원 자료 유출‥\"원전 제어망은 안뚫려\" - MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVEtSU2o5VlYxUHFKMFliTngyM0FLOFdtU0xlZm9VV3Y4QzVtSWVuV3ZhdDNYcllPY0s0Q1p4SWFlWmdZN042aHl4Q25vRXp5WlpKS2NpSGRCSEdzN0xpakFoX0ZUdExuMlNfcEhqR2ozS0V3aVHSAXZBVV95cUxQYlRCQTBfTEdYelI3YTZSeC1jT1kyWjJpWVFjdHZybFJUTGJyU0pDLXU5UlFvVGZzM0dycmxfVWY0bWhiQTFzS2hhdXFKQ0kydGlVMkdrRDNQMWVpWi1rTzNtRTlWd0tlSjYxWWphN3BOSnpBbXRR?oc=5",
+          "published_at": "2026-12-20 10:48"
+        },
+        {
           "title": "[특징주] 비나텍(126340), AI 전력 수요 훈풍…공급망 재편 수혜 기대 - 인천일보",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95ZlhDMnNMUDNIRmowN2JCNklOa2V0SVNINTg0QV9NWUlkWS1pa0ZIeTQ2NzBwM3JVQmtMRDNFY2VtTmdNd3pLRnJqYXRSV3hMbDMtd2t4RnpMWTlDTElvUk5DRXZJU2hYRGhiS3cwdjA?oc=5",
           "published_at": "2026-12-20 07:08"
-        },
-        {
-          "title": "[ET특징주] 대우건설·두산에너빌리티, 체코 원전사업 결렬에 동반 하락 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxNUzIwajh4Slo2bXlhVTBxUU9GRFVZSWtxcVptUnlsT1NZaTNXajRNZkh4cF85dHZ0X09aR19BdmZXSzlpX2R3N292ajQ2Y2Z1ZUQ1SEJDY3ZtZ1VlbFA3Tmc3MExxREZ4Z2xIMG1LQ0pUeEZjd3pDVGtlUVVRYUNVcHlWV3VHMlh5d1RCNGZNbFJILS1nR1V6SGdZVnZuQXhmS2F2WjNUT1N3TGFoOUxfdi0xWTBwcUJGaEJNMjIwNW9HVDF5dVBzV3pFbmtzemh1eElZZUpwWDQyQ2pyS1BrWnM0ZjBWaEdwZDIwUjB5azduVl9feTEzLTJhS25wMU02bzhFRklfd0NWbkozWE14WFlHcnlrd1dFTGtTbFZTSDBhT0Exc3BhcWh3MEhuVlE3UXJERElQSGRtdG0yMnJCZGxwb3pTZjdPNG9jVFF3T2JhYTBHUWx1SDFDYnlwRk5QWGdvdk9zWkN5M0ExbURQQjVJYk9sT2FIZEVkZ3gxbnQyUExLVEFuRGdOaG1zZl9Bc0M2RnJscDYzWFE1cEoyR1hrZ1A0Zy10eHdiQUYtdnA3Sm15eVhsVVR1aDhFcGc1QlJkejNsT3V2Tl9kVldPQmtpN2EzOXg2YjBtMjdnYlgxdEY4VGtjLTkzYjU4TWNPckc3Y2ZKLWlOelkwc1FIMzZwaHVvNmlSUHBhT1o5YXdpUWVjcXVra29Vdm5EajZhcXljMWx4NVJEc1RvYl9QUnBIX2VfTF9Bd0JjQ2JFLTZnaTdsRGVHNFdhdlVDTGVKS2l4YUVEZjdYZDVvblFfNlZKeE9fYkdKVFBnOThwOFlyeHNWWHI0X1dEakFuVXU0NzY0M1kwbzRoSEMwQWVWbWQ3MnlOdmhBS2ZFUEZqZkROR3hfUEd0c2tPeXN1eUt0dnRoRTRIQ213SF9WbFJFZEZTUlZycnl0R1FBbWtYZjNkZDlVQkVSODZ0S3A0TEhKY3NiSS1JRzVETGhtR250SGVvd1NoZnBMRFkwSjJja2RYNUp1U0JKMUl3QnhOcFZlZnpadEdWS0ZTSzhLaXBzLVNqSVJENWtIQUFLRzVIM05CSGMwVUozaFEySXpKNl84OW9jTWpjSURkemRqRkRTR1BNMDRtZw?oc=5",
-          "published_at": "2026-12-19 19:44"
         }
       ]
     }
