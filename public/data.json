@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:01:32.659899+00:00",
+  "updated_at": "2026-12-25T06:36:59.632677+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -32,9 +32,9 @@
     {
       "name": "원/달러 환율",
       "display": "USD/KRW",
-      "price": "1,333.29",
-      "change": "-0.29%",
-      "is_up": false
+      "price": "1,335.67",
+      "change": "+0.20%",
+      "is_up": true
     },
     {
       "name": "미국 10년물 국채",
@@ -62,7 +62,7 @@
     {
       "id": "cal-01",
       "date": "2026-10-10",
-      "d_day": "D+75",
+      "d_day": "D+76",
       "country": "US",
       "event_name": "미국 9월 소비자물가지수 (CPI) 발표",
       "importance": "HIGH",
@@ -72,7 +72,7 @@
     {
       "id": "cal-02",
       "date": "2026-10-11",
-      "d_day": "D+74",
+      "d_day": "D+75",
       "country": "KR",
       "event_name": "한국은행 금융통화위원회 기준금리 결정",
       "importance": "HIGH",
@@ -82,7 +82,7 @@
     {
       "id": "cal-03",
       "date": "2026-10-16",
-      "d_day": "D+69",
+      "d_day": "D+70",
       "country": "US",
       "event_name": "미국 9월 소매판매 (Retail Sales)",
       "importance": "MEDIUM",
@@ -92,7 +92,7 @@
     {
       "id": "cal-04",
       "date": "2026-11-04",
-      "d_day": "D+50",
+      "d_day": "D+51",
       "country": "US",
       "event_name": "미국 연준 FOMC 정례회의 기준금리 결정",
       "importance": "HIGH",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-24 19:01",
+      "detected_at": "2026-12-25 06:36",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합) - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y2MwRnF1Wlp4Y3ZFRmFDdnJKRDFjcDA4X3h3aF94eFRzMXQxREFyR0xYSmlpYnJXX05MUEx6OXhjYkVnbXdOVHEwSGRpN193UHdJb2QtclR2cWvSAWBBVV95cUxNT3gzaC1RYXFCeXI2Nl9jSkk1Ym92MTNwZm9SR1lhMUFsTVZuejlZM2dNMEdDQWZ0QXlOdEFfTlZsWUN6b3JtNDkzZ3JDUzc1ZGxMYnl0TnRYeUd4RWxRZHk?oc=5",
-          "published_at": "2026-12-24 07:16"
+          "title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+          "published_at": "2026-12-25 00:48"
         },
         {
-          "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnktYU9rOUZBa0dZUUlYdjFPZno4Si1uenZ2OXF2S3ZYNnVpZml5Y0hpVWNod2FyUzQ3N3poa1c5ck9pTUhKRVJodktMYUlLc1pINURxT2dBekFi?oc=5",
-          "published_at": "2026-12-24 14:12"
+          "title": "[오늘장 특징주]델, 포드, 엔비디아 - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNlNVTWdmLUlZZ0h0N0dLUEpPb3dLUlZsN3NDSnFIOFQxcWpWemJFY3RyRmhFemw0TElJdEtCeWF4V3VIRFVTWC1DZG9DaUdkYlpzemU1cUdRdjFMc09QYUJNX3UwZDFYTGc2VFhFUmJHMFEwUm9vaGg5ODNlcjRIdQ?oc=5",
+          "published_at": "2026-12-24 22:31"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-24 19:01",
+      "detected_at": "2026-12-25 06:36",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
+          "title": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조 - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XUjFFZ3RuRTBYemE4M2ExelMweEdiX181eHFzbTdnN1dzelVkRW1BdnJ1ODBqUDFjX2xyMmJlaWYzczY4M0l1WnFzY1Q0ZzlSMEUxRlJGdGl6MWdoU2tvLWF0Mk53b1ZqZ3hZVUZEbEg?oc=5",
+          "published_at": "2026-12-24 23:25"
+        },
+        {
           "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
           "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
           "published_at": "2026-12-18 17:11"
-        },
-        {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "published_at": "2026-12-18 19:54"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-24 19:01",
+      "detected_at": "2026-12-25 06:36",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,9 +671,9 @@
       ],
       "sources": [
         {
-          "title": "밸류업 지수 리밸런싱 앞두고 금융·자동차 저PBR주 매수세 집중",
-          "url": "https://news.google.com",
-          "published_at": "2026-12-24 19:01"
+          "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X] - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VE5vZjIya1ozQzB0RUNOMGFhemtZb25WZG01OGx2YTZJN0ZqUlJHTGRra3B5U0pvMVl0S1NzQ2tKY0Jub19Lbm5MREVXWUJvTnBPRHNJREVLUQ?oc=5",
+          "published_at": "2026-12-25 00:00"
         }
       ]
     },
@@ -683,7 +683,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-24 19:01",
+      "detected_at": "2026-12-25 06:36",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,9 +721,9 @@
       ],
       "sources": [
         {
-          "title": "[특징주] LS에코에너지 급락…미·중 무역휴전 연장 여파 - 자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82T0NXNmhJUWZfWFpRRzl4SENMcG5fTFZHbGJWaEJVNzlkd2Z0QU9oLTdER1dqZlFyekl0enlZMDBuS1ZzZUlYMlhpeWhDNUJtay1VZ05RaTM4ZHpXTFdJc3RrcExJNXhz?oc=5",
-          "published_at": "2026-12-24 09:30"
+          "title": "[뉴욕 특징주] XPLR 인프라, 아레스 피인수에 96% 폭등…AI 전력 수요에 재생에너지 ‘몸값’ 귀해지나 - https://www.moneystorm.kr/",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nM2pWZ1V5dFA1OUlwQnZfeC1tOEtUb0hBTEdkRXRhem5JZnVySWR2NVpreVJlZmdOV0Q2YkdSOHdFNDhRUlNiQnhhOFMxOWx3SkM5RUQyY0llZjQ1X0dCcTBrUHVzYVZyUjQ4?oc=5",
+          "published_at": "2026-12-25 01:07"
         }
       ]
     }
