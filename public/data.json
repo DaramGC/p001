@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:30:47.013734+00:00",
+  "updated_at": "2026-12-26T22:12:41.639251+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-26 13:30",
+      "detected_at": "2026-12-26 22:12",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대” - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5",
-          "published_at": "2026-12-26 07:43"
+          "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나 - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI?oc=5",
+          "published_at": "2026-12-26 06:31"
         },
         {
-          "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자 - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53Rjd1bFZvYUVta2U1d2dpb3gyb1cwOEo2ZHAtdjZRNDdxVlJPbHhVVV9COWE2LWExVXFIUU1fYi0zYTV3X1BmVW5JU3gyaGxOVEFlaXN1T0R4QQ?oc=5",
-          "published_at": "2026-12-26 05:38"
+          "title": "[기자수첩] ‘HBM 왕좌’ 흔들리는 SK하이닉스 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3VKMXloYXdIR3hHdWExam9GVEZUdDBvdkV2MDB1SUQzMmY2OUtiUDROTlZvTW1DbC1GYm1aQlpubjNHOTdlR2QxWE1fMnJtTU1xcnlycnBYVmR0NTdyMXY4M2YwdFpCQ3c5Z0pPcHNob1RkWGY5aHFNeDd2SXlSTkM0MVJ5T1nSAZsBQVVfeXFMUHVOUFNMWEQwOGxoSlZUYzVrR3luckhiWXRHXzdROVVMRlRYNUJOa0VYdHhtSmdaYkhtWDNObVNxaVVIMUY4S3kyTWU1eENlS1Jvc19IWG1OU0JqdkVwaHpCVElYcmtiVk1xY0FmemJRdVAzRU5XeklrcnNNY09MUmtUR1ZuZWJrR25taXpOUldDRDhPUE9LdWRXY0E?oc=5",
+          "published_at": "2026-12-24 22:00"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-26 13:30",
+      "detected_at": "2026-12-26 22:12",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,9 +623,9 @@
       ],
       "sources": [
         {
-          "title": "붕어빵 한 개 1천원…고물가에 달라진 대구 겨울 간식 풍경 - 영남일보",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOeXdxZERIdWlMeGhjdjFiTlNUVHAzSy1jVlY4SWptSlJEUEs3ak8zWHcxMnRkeC15OEhuZE5HTGs2MmZ3X2NmNGZ1anB5RE04Z2NWYTkyTi1qUzdSZ2JUOFQ2LWZLa24yRzU0?oc=5",
-          "published_at": "2026-12-26 06:56"
+          "title": "호떡·핫도그·고구마, 안 비싸진 게 없네…추운 겨울, 간식 물가는 ‘후끈’ - 문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2V19NbHdBTTVmRWowS05IejB3ejQzUjRrN1c0Z2VzUlFna21vbVRTNkNUa19hT2JaNVVoeTdaelQ1bUM5R3UtZjFBQWNXT3NK?oc=5",
+          "published_at": "2026-12-26 07:35"
         },
         {
           "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-26 13:30",
+      "detected_at": "2026-12-26 22:12",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -674,11 +674,6 @@
           "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저 - 마켓인",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5",
           "published_at": "2026-12-26 07:08"
-        },
-        {
-          "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소 - 매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbU9PamFzZEUwXzFlOW5NOFJQdVo5VTFSSW93NEJlVFNXX2ExOUpKRWJzbFdJNkhiMFdNTGFXMXY3MHExbFgzaWRTVmpud05RV1E?oc=5",
-          "published_at": "2026-12-26 06:19"
         }
       ]
     },
@@ -688,7 +683,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-26 13:30",
+      "detected_at": "2026-12-26 22:12",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -726,9 +721,14 @@
       ],
       "sources": [
         {
-          "title": "10대 건설사 정비사업 수주 70조 눈앞…현대·삼성·GS가 39조 ‘싹쓸이’ - 에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmbWZyNnlBWnNMM2lvVmdXMGpUdFZsdW84TUVtZ1Fub3pVWUtGZ1BRZmtXZk1qUW1pVS1VaUQ0NWRYN1psckplZjZBSkwwT2daTGR1M0hQdEswTGl5c3hTMzZ4VQ?oc=5",
-          "published_at": "2026-12-26 00:00"
+          "title": "수주 훈풍에 방산·원전 ETF '훨훨'…로보틱스도 강세 - MTN 머니투데이방송",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVVloa1RlNmhuOS1qM1Q3SmhqSEFMVHJQNHFUcVFib01fTklLNm4zM0hodnp0NnM4dG5sM2pfY2YxUHk3R2lDakhmNmVvUmQ5WVlITjBtT1dRbzFlYzE0?oc=5",
+          "published_at": "2026-12-26 21:00"
+        },
+        {
+          "title": "블룸에너지 날개 단 LS일렉트릭, 누적 수주 5억 달러 돌파 - 뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aRlRzZ0lxSGtqMGE5ZkQzazc2U1FaREdVMG5kdGZuNXpMRmVGcndxd1d0REswZzdIUzlRYmtzM21IZ3JFRlY5OWtlUldTZEpxOUVOUEwwaGJXXzF1VUtXcNIBeEFVX3lxTE5MbGdtMmlTaXctZzFfSWZvZk8xSGNIQWY1akFrUWMwQ3RRdzdjaFdTbFRlQ1l1MHRMb1pQMUdQTGxaOUhnaW5EbldDczF1d0JCNm04ekpxRjZyd1kxRy1GRXBmOV9XUUwxR0tHYUNaX0k0UklVeGhxNQ?oc=5",
+          "published_at": "2026-12-26 22:00"
         }
       ]
     }
