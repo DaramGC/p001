@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:44:13.104577+00:00",
+  "updated_at": "2026-12-27T22:32:01.101793+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2026-12-27 13:44",
+      "detected_at": "2026-12-27 22:32",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "‘업계 최초’ HBM4E 양산…SK하닉, AI 메모리 경쟁 선두 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wVG9IVE9FZ2dLR0YzTkpyVWF3ancyREVjeE5KeGMyMm92M09sMzB5OXVhQmFWYXVMOVZzMUdHNHJ3Wldnd05HdGhBTURxcmJoQl9FNg?oc=5",
-          "published_at": "2026-12-27 10:28"
+          "title": "속보 트럼프 \"대중 반도체 수출통제법 서명 안 해...발효는 허용\" - YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mS05TV0RaNGZHN24yZUVJR3JGYXp6aWk0SnNwTU5wOGxta0RscmVIQ2xxWl9EbmJFQmFkdC1JQ25IcldHaGVCNVk0X0hrb0s4ZGd0Y2FXQl9zck9qZ0tRb2I0ckt5cGVJLW9fdWRvaGxCVzRyNWc?oc=5",
+          "published_at": "2026-12-27 22:02"
         },
         {
-          "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
-          "published_at": "2026-12-27 03:26"
+          "title": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망] - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVGZ3Yy1sWFF5amxORUFZWkx3OFFmOGRDMllaNEpTakJaV2VKV3l0R0xtUFg4MXpfbXJKeWJrZWZocUtPSVhZYUlncXM1ZW00LVRqLTRseHpRdw?oc=5",
+          "published_at": "2026-12-27 09:02"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2026-12-27 13:44",
+      "detected_at": "2026-12-27 22:32",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\" - 연합뉴스 한민족센터",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kT3h4bzBNSUVsOXY5R20xTHNHdjh2WFFhMWVsWm82UVVwNFoyb25kYUlwR0F3N1ZtQnZiMlV5SlExWHl4RkdQN29SSUpqTks4S3h2b3hhSFZVbmU2SVZVZW1CX2xxd2JMQ2tuRnBYbENGXzJD?oc=5",
-          "published_at": "2026-12-27 03:00"
+          "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
+          "published_at": "2026-12-27 08:15"
         },
         {
-          "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYnhBWXJNM0s4QXdiUFhXTFlkSlNZRjlfYS1PQTE1ZjI2NDhvaW93cm9QOU5Rbml0VW5WTlYwZTRHVnd2LWFaRVhvVHZqTmVfaW9ZS3g5SHBCNjjSAWBBVV95cUxQcjdVVXlvTG9MSXl2TVNqak5KT1piVVB1SEZvS0JCWk1sZ1JURGo2VjE0VVhpZVZxSmJxRS00Mi1FczhzMzVwdUlvN29MVDczTVBhUTU1dHBDTy0yMFM4Qm0?oc=5",
-          "published_at": "2026-12-26 20:47"
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+          "published_at": "2026-12-18 17:11"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-27 13:44",
+      "detected_at": "2026-12-27 22:32",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,9 +671,14 @@
       ],
       "sources": [
         {
-          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\" - 연합뉴스 한민족센터",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kT3h4bzBNSUVsOXY5R20xTHNHdjh2WFFhMWVsWm82UVVwNFoyb25kYUlwR0F3N1ZtQnZiMlV5SlExWHl4RkdQN29SSUpqTks4S3h2b3hhSFZVbmU2SVZVZW1CX2xxd2JMQ2tuRnBYbENGXzJD?oc=5",
-          "published_at": "2026-12-27 03:00"
+          "title": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망] - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVGZ3Yy1sWFF5amxORUFZWkx3OFFmOGRDMllaNEpTakJaV2VKV3l0R0xtUFg4MXpfbXJKeWJrZWZocUtPSVhZYUlncXM1ZW00LVRqLTRseHpRdw?oc=5",
+          "published_at": "2026-12-27 09:02"
+        },
+        {
+          "title": "1180억弗 보증한도…엔비디아 강등에 AI 금융도 경고등 [fn마켓워치] - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIODQxUlM1dUdaSkJYd2U3SENlUmoxeC1GQ191UjNDNTlfdndwY2V3c251QkdiX3NPaDc4bVdnVlkxZFJ4TWF6My1laWZSbXExdnl3X1lad2lJQQ?oc=5",
+          "published_at": "2026-12-27 07:36"
         }
       ]
     },
@@ -683,7 +688,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2026-12-27 13:44",
+      "detected_at": "2026-12-27 22:32",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,9 +726,14 @@
       ],
       "sources": [
         {
-          "title": "반도체가 끌어올린 건설수주 77조…온기는 대형사에 쏠렸다 - 에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWc0s0X3JmNjVWY0t0eUFyc3o3dFV1M2Uxb0J1TjNBS3Z6MFZUSkdWZzJsYjFEX0tpUDk3MUtlUTk2aS1sUzlpUnliam1YYXYzMS1ncFBsT3Z0anM?oc=5",
-          "published_at": "2026-12-27 00:09"
+          "title": "[중국 특징주] 글로벌 변압기 공급 부족 심화…中 업체, 해외 수출 기회 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2WmQzakd1WEJvQkthWlQ2Vms3bDFTdnFIYm5Oc1BBbE1fVUI4ZnRzMTJJOGliQ2QzR25YRGhnSGJJcUN5aEVuWnNFMnphQ3dEN05VNE1PZzJ6TkQz?oc=5",
+          "published_at": "2026-12-27 15:20"
+        },
+        {
+          "title": "[2027 전망]⑫ AI·SMR 건설투자 증가에도 ‘제한적 회복’…원가절감·선별수주 이어간다 - CEO스코어데일리",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02bkllOUpldThvWGtiMDdfOEVzakdCRkxlNmpXbkRzOUJaMzFVN0R1VDZDZ2NWbE1aRHhMby1Cekt3U1hoWmRyQ3oxUGlOZ2Y5eHpCNmVhdWJYaV9TMHNuNFRNY3NwMEhq?oc=5",
+          "published_at": "2026-12-27 22:00"
         }
       ]
     }
