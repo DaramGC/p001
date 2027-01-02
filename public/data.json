@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:11:49.812089+00:00",
+  "updated_at": "2027-01-02T06:52:40.865973+00:00",
   "macro_indicators": [
     {
       "name": "코스피",
@@ -62,7 +62,7 @@
     {
       "id": "cal-01",
       "date": "2026-10-10",
-      "d_day": "D+83",
+      "d_day": "D+84",
       "country": "US",
       "event_name": "미국 9월 소비자물가지수 (CPI) 발표",
       "importance": "HIGH",
@@ -72,7 +72,7 @@
     {
       "id": "cal-02",
       "date": "2026-10-11",
-      "d_day": "D+82",
+      "d_day": "D+83",
       "country": "KR",
       "event_name": "한국은행 금융통화위원회 기준금리 결정",
       "importance": "HIGH",
@@ -82,7 +82,7 @@
     {
       "id": "cal-03",
       "date": "2026-10-16",
-      "d_day": "D+77",
+      "d_day": "D+78",
       "country": "US",
       "event_name": "미국 9월 소매판매 (Retail Sales)",
       "importance": "MEDIUM",
@@ -92,7 +92,7 @@
     {
       "id": "cal-04",
       "date": "2026-11-04",
-      "d_day": "D+58",
+      "d_day": "D+59",
       "country": "US",
       "event_name": "미국 연준 FOMC 정례회의 기준금리 결정",
       "importance": "HIGH",
@@ -530,7 +530,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "MEDIUM",
-      "detected_at": "2027-01-01 20:11",
+      "detected_at": "2027-01-02 06:52",
       "title": "AI 반도체 수요 확장 및 차세대 HBM 패키징 공급 경쟁",
       "summary": "글로벌 빅테크의 AI 데이터센터 설비투자(CAPEX) 확대 지속에 힘입어 차세대 가속기 및 HBM3E/HBM4 공급망 수혜 기업으로 자금 유입이 집중되고 있습니다.",
       "deep_dive": {
@@ -575,14 +575,14 @@
       ],
       "sources": [
         {
-          "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
-          "published_at": "2027-01-01 08:43"
+          "title": "\"AI보다 더 빨리 변해야\"...SK하이닉스 곽노정, 새해 화두는 ‘속도’ - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xRHI0VWI5ZDFKbFgzYlJuZmhfaC1pZUFhYnRlMDB3QzFreUR6cW9XT3otVmZVVTVoWkRET1VueFVLV1NZVkd4d0RhdUtIT25feXFDYQ?oc=5",
+          "published_at": "2027-01-02 04:37"
         },
         {
-          "title": "반도체 소부장 2027 : 분야별 종목 및 특징주 - 네이버 프리미엄콘텐츠",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnhHV1FjMGVLcmhfSUlFUXRHNVZjZGYtdTZZSW9sOUlVbU5mVjhqV2ZVXzhVU0M5NTVlQzFuMHJYV2JyVnR4cGdQUGhyWU5jeHhGdHJYY0l4ZUZnLWlDdzJDbW55T1V6VV9CUDN5MHJpWGtBeDNjbDE3N25MX0pZWXJGSQ?oc=5",
-          "published_at": "2027-01-01 15:30"
+          "title": "반도체 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합2보) - 연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hV0ZPQl9xRURWdWFNWFhHZ25HT0NqR2xsbXVFYThYeUtsNHI3RlRGOG54VThCRXVrLU16M3c3WVYxUm9PYUxoN3MyM3BkdVloUHpxbS12MldZTzJGbUJyTEgtYjFKN0FZemtKeURwLTQ?oc=5",
+          "published_at": "2027-01-01 02:11"
         }
       ]
     },
@@ -592,7 +592,7 @@
       "lifecycle": "MATURE",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "HIGH",
-      "detected_at": "2027-01-01 20:11",
+      "detected_at": "2027-01-02 06:52",
       "title": "미국 기준금리 정책 경로 및 국채 금리 안정화 기대",
       "summary": "연준(Fed)의 완화적 통화정책 기조와 물가 지표 안정세가 지속되며, 미국 장기채 금리 진정과 함께 빅테크 성장주 밸류에이션 부담이 점진적으로 완화되고 있습니다.",
       "deep_dive": {
@@ -623,14 +623,14 @@
       ],
       "sources": [
         {
-          "title": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상' - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhMEFUbVVMZm9uUFBoS01KMHp5NFp6Z2xBTGNXUTFobkFGMjAxdHpaSHo4a1hDZkw3Y2toRjBmTms1c21UbmRrWUwzRC1HeGp0UVZHaXdhMmVfZzZKaHltbDZkdHMtaXJqYWJR?oc=5",
-          "published_at": "2027-01-01 12:52"
+          "title": "외식 물가 상승률 1위 김밥 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rVVVUREpiUUl2ZWlsRXJGaVdxcDdhakpWUU9lLVBQcFhTNlcyLTRNQlhMc29SVHl0bWVHOGtVU0tTeGptUDBUYUhRWEVnNHBEYU8yOWR0QU5Qdw?oc=5",
+          "published_at": "2027-01-02 04:37"
         },
         {
-          "title": "달러-원 환율, 1,327.40원으로 야간거래 마감 - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oc1gxZDd1XzNJMFlrdWxXOVVXSXBnVzlNVnNoYlFtTWZudG00cjdkWXAwenlYMWg2X19LMmQ0dVVLMWhEMDFxUTFwbU5IZ2ZVcmNEQVcxV0xQRkd5UnJMWGpfNlhMSGlwOUVEd0V3WkI?oc=5",
-          "published_at": "2026-12-31 17:27"
+          "title": "中법원, 헝다부동산 파산 선고…채권액 240조원 규모 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1saktfZ2dNSnVOZ25Kc3FNM25DbUZtWVdWb0hjQkd2VHVGSzdGVVoyekFYNGw4Vkcyc1JjVkJHUXZpd1NHeUdVVTZkbGVrWGhTMlpnT18xYWVXbDDSAWBBVV95cUxNWEV6TjJZakRJN1hjMUtWQzBiZ2Rhd08wRlBXWGF6M1IzX1hsRHhPZVJYdUJERXQ1OXViNWtqcnhqdHozbzR6bFRmcnFHRGR2RFpBVEFIVmpYSmhWSmthSWE?oc=5",
+          "published_at": "2027-01-02 00:30"
         }
       ]
     },
@@ -640,7 +640,7 @@
       "lifecycle": "SURGING",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2027-01-01 20:11",
+      "detected_at": "2027-01-02 06:52",
       "title": "국내 밸류업 프로그램 2차 랠리 및 배당·자사주 소각 본격화",
       "summary": "한국거래소 기업 밸류업 가이드라인 강화 및 상장사들의 자발적 주주환원 공시가 확대되면서 저PBR 지주사와 금융주로 기관 및 외국인 자금 매수세가 유입되고 있습니다.",
       "deep_dive": {
@@ -671,9 +671,9 @@
       ],
       "sources": [
         {
-          "title": "밸류업 지수 리밸런싱 앞두고 금융·자동차 저PBR주 매수세 집중",
-          "url": "https://news.google.com",
-          "published_at": "2027-01-01 20:11"
+          "title": "[특징주] KB금융 4%대 강세…은행株 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1MzJPcXhpeThMTkl3T2ZJbEs3RlhKMnZjNkcyZl85T1ZiTzlhWkxwVUQ3SWdRM3NlXzlxNG5kaXJFYWZhZWhDRnE5eEo3S2VVQnRVR3I2UTBDejBqV1ZRTXZYVVViQ19W?oc=5",
+          "published_at": "2027-01-01 13:47"
         }
       ]
     },
@@ -683,7 +683,7 @@
       "lifecycle": "NEW",
       "time_horizon": "MID_LONG_TERM",
       "priced_in_risk": "LOW",
-      "detected_at": "2027-01-01 20:11",
+      "detected_at": "2027-01-02 06:52",
       "title": "글로벌 AI 데이터센터 전력망 슈퍼사이클 및 K-변압기 수주 호황",
       "summary": "AI 연산 폭증으로 미국 전력망 용량이 한계에 도달하면서 초고압 변압기와 전력 기자재 공급 부족이 심화되어 국내외 전력 인프라 기업들이 사상 최대 수주잔고를 기록 중입니다.",
       "deep_dive": {
@@ -721,14 +721,14 @@
       ],
       "sources": [
         {
-          "title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자노트-②조선] - 에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zUXZ6MmxJRllGeEM4S2JiU0h4bnA3VjN1WW5seWNVYjc0OUtKcHIxaVIwdUNTMG80bDFhS01KV20yS19uNVdWNmFBZjVXX0ZKeUZhaW5XR0IyUHUwaFhHbFdpZw?oc=5",
-          "published_at": "2027-01-01 19:42"
+          "title": "'27년 주목받는 해외주식 10선…신한투자證, AI·우주·전력에 베팅 - 조세일보",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12c0gwNHQ1ay1TVmtObXhrMjEzTHNVRWNiS1NwY3RhODQ0UlJXSlFhWEttUmRqUVFDcjJ1Q19yOHZhcEhFS1RGN1Rzb2dENzVoSWd0ak9rdWVUdFM4MUgw?oc=5",
+          "published_at": "2027-01-01 06:36"
         },
         {
-          "title": "[단독] AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주 - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43VEdneGdxTWNRcmUtMVlCcEdSM1dMTzZ2WTBJSUQ0eFByMXltU3hlQVowb2FTRHU3ZUx2b0xKNmg4eFBYbGxiemdOSWUyWDhqaDNGdFpXYTk5dw?oc=5",
-          "published_at": "2027-01-01 06:06"
+          "title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자노트-②조선] - 에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jeGpBamlXVkVIR2QzMnhORDFBYjJqNnhuYlFCWUdxendQellYMTRQOHI1T3B5clp2QzBYRGZaWjZFODlQaXRiZTluWW9TaTk2TUlnWjZST09Dbzg?oc=5",
+          "published_at": "2027-01-02 06:00"
         }
       ]
     }
